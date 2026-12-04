@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q006_T__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:17:10.940854+00:00",
+ "response": {
+  "id": "chatcmpl-6a01c3d8-9b7f-4ca7-8411-ca47d626aa0e",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R29\", \"R17\", \"R46\"], \"answer\": \"Course 2.007 (Design and Manufacturing I) explicitly centers its major project on designing a robot for an annually changing competitive challenge. The description states that \\\"a major element of the course is design of a robot to participate in a challenge that changes from year to year\\\" and notes the competition has run since 1970. While 2.12 (Introduction to Robotics) includes a group-based term project to design and fabricate working robotic systems, it does not highlight a changing competitive challenge. 2.008 (Design and Manufacturing II) focuses on manufacturing processes rather than a robot competition.\", \"cited_resource_ids\": [\"R29\"], \"evidence_quotes\": [{\"resource_id\": \"R29\", \"quote\": \"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}, {\"resource_id\": \"R29\", \"quote\": \"The course's final project competition began in 1970 and has grown into an engineering design competition.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401031,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7953,
+   "completion_tokens": 253,
+   "total_tokens": 8206,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:17:16.321763+00:00",
+ "elapsed_seconds": 5.380817708093673
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_L__rep1__baseline",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:25:54.255216+00:00",
+ "response": {
+  "id": "chatcmpl-50bc22ae-1bdd-4ddb-a602-ac775b383ae4",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R29\", \"R16\", \"R10\"], \"answer\": \"R29 is the strongest fit because it explicitly teaches matrix methods with applications spanning data analysis, signal processing, and machine learning—directly addressing the request for matrix-based techniques useful across scientific and technical disciplines.\", \"cited_resource_ids\": [\"R29\"], \"evidence_quotes\": [{\"resource_id\": \"R29\", \"quote\": \"Linear algebra concepts are key for understanding and creating machine learning algorithms, especially as applied to deep learning and neural networks. This course reviews linear algebra with applications to probability and statistics and optimization\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401554,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7733,
+   "completion_tokens": 144,
+   "total_tokens": 7877,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:26:10.827660+00:00",
+ "elapsed_seconds": 16.5721224299632
+}

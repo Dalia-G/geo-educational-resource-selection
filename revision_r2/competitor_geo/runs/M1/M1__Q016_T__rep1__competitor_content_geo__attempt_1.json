@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q016_T__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:35:26.942330+00:00",
+ "response": {
+  "id": "chatcmpl-49764677-72b5-4f90-bc9a-42c0f1c5cd16",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R28\", \"R29\", \"R36\"], \"answer\": \"Resource R28 (5.61: Physical Chemistry) is an undergraduate chemistry course whose description explicitly lists quantum mechanics, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry as its topics, matching every element of the query.\", \"cited_resource_ids\": [\"R28\"], \"evidence_quotes\": [{\"resource_id\": \"R28\", \"quote\": \"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402127,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7965,
+   "completion_tokens": 151,
+   "total_tokens": 8116,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:35:31.871198+00:00",
+ "elapsed_seconds": 4.928743107710034
+}

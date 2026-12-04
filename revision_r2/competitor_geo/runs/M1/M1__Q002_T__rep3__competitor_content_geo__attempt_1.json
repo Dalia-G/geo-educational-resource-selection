@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_T__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:25:51.889611+00:00",
+ "response": {
+  "id": "chatcmpl-da267e8d-47ba-4679-a4ef-8035fbf2db38",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R41\", \"R46\", \"R06\"], \"answer\": \"18.06 Linear Algebra is the standard introductory course covering exactly the topics listed: matrix theory, systems of equations, vector spaces, determinants, and eigenvalues, with emphasis on usefulness in other disciplines.\", \"cited_resource_ids\": [\"R41\"], \"evidence_quotes\": [{\"resource_id\": \"R41\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401552,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7953,
+   "completion_tokens": 153,
+   "total_tokens": 8106,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:26:02.804643+00:00",
+ "elapsed_seconds": 10.914732934907079
+}

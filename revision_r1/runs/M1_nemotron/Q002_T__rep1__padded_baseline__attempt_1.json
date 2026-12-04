@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:35:16.095221+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-c1d53a2f-34b1-455f-8ec9-4c426b14ecf8",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R16\", \"R01\", \"R02\"], \"answer\": \"The query asks for a course covering matrix theory, systems of equations, vector spaces, determinants, and eigenvalues. Resource R16, 18.06: Linear Algebra, explicitly lists these topics in its description, making it a direct and complete match. R01 and R02 are mathematics courses but do not mention these linear-algebra topics in their descriptions.\", \"cited_resource_ids\": [\"R16\"], \"evidence_quotes\": [{\"resource_id\": \"R16\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796222116,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4501,
+   "completion_tokens": 188,
+   "total_tokens": 4689,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:35:21.514758+00:00"
+}

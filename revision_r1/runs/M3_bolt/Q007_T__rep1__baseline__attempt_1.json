@@ -1,0 +1,37 @@
+{
+ "request_id": "Q007_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:39:25.988641+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-dc97b192-4433-473e-a08d-74bfa432cce1",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R17\", \"R15\", \"R18\"], \"answer\": \"Resource R17 directly covers mathematical modeling of computational problems, common algorithms, data structures, and performance analysis, matching all aspects of the query. It emphasizes the link between algorithms and programming and introduces performance measures. \\n\\n\\\"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\\\" \\n\\\"It emphasizes the relationship between algorithms and programming and introduces basic performance measures and analysis techniques for these problems.\\\"\", \"cited_resource_ids\": [\"R17\"], \"evidence_quotes\": [{\"resource_id\": \"R17\", \"quote\": \"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796225966,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3006,
+   "completion_tokens": 196,
+   "total_tokens": 3202,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:39:28.655449+00:00"
+}

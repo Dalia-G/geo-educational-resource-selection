@@ -1,0 +1,37 @@
+{
+ "request_id": "Q016_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:25:57.147895+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-0e4533d8-f851-457e-b702-fe2b0c48c26b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R01\", \"R02\", \"R12\"],\n  \"answer\": \"R01 is the only resource that explicitly lists all the requested topics: quantum mechanics, molecular orbital theory, molecular structure, spectroscopy, and photochemistry. The course description directly states these as the covered topics, making it the definitive match. R02 covers atomic and molecular electronic structure but does not mention quantum mechanics, molecular orbital theory, spectroscopy, or photochemistry. R12 focuses on organic reaction mechanisms and carbonyl chemistry, lacking the quantum mechanical and spectroscopic topics.\",\n  \"cited_resource_ids\": [\"R01\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R01\",\n      \"quote\": \\\"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\\\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221557,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2993,
+   "completion_tokens": 210,
+   "total_tokens": 3203,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:26:02.777262+00:00"
+}

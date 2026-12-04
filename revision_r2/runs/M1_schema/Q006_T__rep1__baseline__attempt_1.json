@@ -1,0 +1,37 @@
+{
+ "request_id": "Q006_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:25:12.498740+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-7c7ae04c-6256-4e44-ad2c-d3d1f91590e8",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R06\", \"R01\", \"R04\"], \"answer\": \"Course 2.007 (Design and Manufacturing I) explicitly centers on designing a robot to compete in an annual challenge that changes each year, matching the query directly. The description states that a major element is the design of a robot for a challenge that varies annually, and the final project competition has run since 1970.\", \"cited_resource_ids\": [\"R06\"], \"evidence_quotes\": [{\"resource_id\": \"R06\", \"quote\": \"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}, {\"resource_id\": \"R06\", \"quote\": \"The course's final project competition began in 1970 and has grown into an engineering design competition.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401512,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2987,
+   "completion_tokens": 194,
+   "total_tokens": 3181,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:25:17.769879+00:00"
+}

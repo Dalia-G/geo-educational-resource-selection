@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q018_L__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:21:27.072810+00:00",
+ "response": {
+  "id": "chatcmpl-5e3850c8-826b-4cbe-9be9-01e8ce312f21",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R25\", \"R04\", \"R44\"], \"answer\": \"The primary match is 2.051 Introduction to Heat Transfer, which explicitly teaches how heat moves through systems and how to formulate models to study, analyze, and design heat transfer equipment. Fluid Dynamics (2.06) is a strong complement because convective heat transfer requires fluid mechanics, and Thermodynamics & Kinetics (5.60) provides the thermodynamic foundation underlying heat transfer.\", \"cited_resource_ids\": [\"R25\"], \"evidence_quotes\": [{\"resource_id\": \"R25\", \"quote\": \"This course is an introduction to the principal concepts and methods of heat transfer. The objectives ... are to develop the fundamental principles and laws of heat transfer and to explore the implications ... to formulate the models necessary to study, analyze and design heat transfer systems ... and to develop the problem-solving skills essential to good engineering practice of heat transfer in real-world applications.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401287,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7944,
+   "completion_tokens": 216,
+   "total_tokens": 8160,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:21:33.110077+00:00",
+ "elapsed_seconds": 6.036954292096198
+}

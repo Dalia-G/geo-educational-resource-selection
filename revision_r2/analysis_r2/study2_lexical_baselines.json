@@ -1,0 +1,26 @@
+{
+ "baseline": {
+  "n_docs": 48,
+  "bm25_top1_target": 47,
+  "tfidf_top1_target": 44,
+  "bm25_nontarget_top_same_dept": 7
+ },
+ "entity_structure_geo": {
+  "n_docs": 48,
+  "bm25_top1_target": 47,
+  "tfidf_top1_target": 43,
+  "bm25_nontarget_top_same_dept": 6
+ },
+ "faq_geo": {
+  "n_docs": 48,
+  "bm25_top1_target": 48,
+  "tfidf_top1_target": 45,
+  "bm25_nontarget_top_same_dept": 6
+ },
+ "full_geo": {
+  "n_docs": 48,
+  "bm25_top1_target": 46,
+  "tfidf_top1_target": 41,
+  "bm25_nontarget_top_same_dept": 8
+ }
+}

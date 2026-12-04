@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:18:12.305095+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-95b8e4e4-8967-4e52-9c5d-daac8446f767",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R16\", \"R01\", \"R02\"], \"answer\": \"R16 is the only course whose description explicitly lists matrix theory, systems of equations, vector spaces, determinants, and eigenvalues as core topics. It is a basic subject on matrix theory and linear algebra with emphasis on these exact areas.\", \"cited_resource_ids\": [\"R16\"], \"evidence_quotes\": [{\"resource_id\": \"R16\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401092,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2991,
+   "completion_tokens": 159,
+   "total_tokens": 3150,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:18:18.309974+00:00"
+}

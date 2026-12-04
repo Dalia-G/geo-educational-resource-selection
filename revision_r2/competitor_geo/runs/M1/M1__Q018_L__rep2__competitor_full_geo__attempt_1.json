@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q018_L__rep2__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:36:04.430786+00:00",
+ "response": {
+  "id": "chatcmpl-702bcee5-2ddb-408b-ba59-9f4a7c099b20",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R45\", \"R41\", \"R27\"], \"answer\": \"Course 2.051 Introduction to Heat Transfer directly addresses the query by covering fundamental principles and laws of heat transfer, modeling for analysis and design of heat transfer systems, and problem-solving skills for real-world thermal engineering applications. It is an undergraduate Mechanical Engineering course focused on how heat moves through systems and designing thermal equipment.\", \"cited_resource_ids\": [\"R45\"], \"evidence_quotes\": [{\"resource_id\": \"R45\", \"quote\": \"This course is an introduction to the principal concepts and methods of heat transfer. The objectives ... are to develop the fundamental principles and laws of heat transfer ... to formulate the models necessary to study, analyze and design heat transfer systems ... and to develop the problem-solving skills essential to good engineering practice of heat transfer in real-world applications.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402164,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7847,
+   "completion_tokens": 196,
+   "total_tokens": 8043,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:36:09.695450+00:00",
+ "elapsed_seconds": 5.264579457696527
+}

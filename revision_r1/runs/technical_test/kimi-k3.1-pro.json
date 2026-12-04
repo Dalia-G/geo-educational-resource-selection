@@ -1,0 +1,6 @@
+{
+ "model": "moonshotai/kimi-k3.1-pro",
+ "http": 503,
+ "secs": 0.5,
+ "body": "{\"message\":\"Service temporarily overloaded\",\"type\":\"Overloaded\",\"code\":503}"
+}

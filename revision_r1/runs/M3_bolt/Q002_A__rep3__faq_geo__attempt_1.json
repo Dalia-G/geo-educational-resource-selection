@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_A__rep3__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:13:53.083952+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-faf363df-7e97-416f-97f1-15123250ae0c",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n\"abstain\": false,\n\"ranked_resource_ids\": [\n\"R01\",\n\"R07\",\n\"R10\"\n],\n\"answer\": \"The most relevant course is 18.06: Linear Algebra, as it explicitly covers all the requested topics: systems of equations, eigenvalues, and positive definite matrices. This course is designed to provide a basic understanding of matrix theory and linear algebra useful across various disciplines. \\n\\n\\\"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\\\"\\n\\\"18.06 Linear Algebra is an MIT OpenCourseWare course in Mathematics.\\\"\",\n\"cited_resource_ids\": [\n\"R01\"\n],\n\"evidence_quotes\": [\n{\n\"resource_id\": \"R01\",\n\"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"\n},\n{\n\"resource_id\": \"R01\",\n\"quote\": \"18.06 Linear Algebra is an MIT OpenCourseWare course in Mathematics.\"\n}\n]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796224433,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3835,
+   "completion_tokens": 273,
+   "total_tokens": 4108,
+   "prompt_tokens_details": {
+    "cached_tokens": 448
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:13:56.816085+00:00"
+}

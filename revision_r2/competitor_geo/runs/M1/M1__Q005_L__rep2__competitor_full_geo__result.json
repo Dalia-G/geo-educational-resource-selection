@@ -1,0 +1,47 @@
+{
+ "schedule": {
+  "request_id": "M1__Q005_L__rep2__competitor_full_geo",
+  "model_label": "M1",
+  "block_id": "Q005_L__rep2",
+  "query_id": "Q005_L",
+  "repetition": "2",
+  "condition": "competitor_full_geo",
+  "target_doc_id": "DOC_005",
+  "competitor_doc_id": "DOC_039",
+  "order_in_block": "4",
+  "sequence": "184"
+ },
+ "status": "response",
+ "attempt": 1,
+ "metrics": {
+  "valid_json": 1,
+  "selection_usable": 1,
+  "target_first": 1,
+  "target_top3": 1,
+  "target_rr3": 1.0,
+  "target_rank": 1,
+  "abstain": false,
+  "ranked_doc_ids": [
+   "DOC_005",
+   "DOC_039",
+   "DOC_016"
+  ],
+  "first_doc_id": "DOC_005",
+  "first_same_department_competitor": 0,
+  "quote_fidelity": "pass",
+  "finish_reason": "stop",
+  "issues": []
+ },
+ "usage": {
+  "prompt_tokens": 7835,
+  "completion_tokens": 195,
+  "total_tokens": 8030,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "returned_model": "nvidia/nemotron-3-ultra-550b-a55b"
+}

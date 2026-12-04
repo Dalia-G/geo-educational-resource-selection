@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_A__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:06:59.221950+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-c52fa61b-cef1-426e-af1b-dce3c680b731",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R04\", \"R01\"], \"answer\": \"R02 is the standard undergraduate linear algebra course. Its description explicitly lists systems of equations, eigenvalues, and positive definite matrices as core topics, matching all three requirements in the query.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796224019,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2996,
+   "completion_tokens": 137,
+   "total_tokens": 3133,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:07:05.091881+00:00"
+}

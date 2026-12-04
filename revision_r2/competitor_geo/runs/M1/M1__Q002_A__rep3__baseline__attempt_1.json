@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_A__rep3__baseline",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:33:30.948744+00:00",
+ "response": {
+  "id": "chatcmpl-137fe05f-a360-4374-aab6-34f9e46587f9",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R28\", \"R21\", \"R31\"], \"answer\": \"18.06 Linear Algebra directly covers all three requested topics — systems of linear equations, eigenvalues, and positive definite matrices — as stated in its description. It is the standard introductory linear algebra course with an emphasis on topics useful across disciplines.\", \"cited_resource_ids\": [\"R28\"], \"evidence_quotes\": [{\"resource_id\": \"R28\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402011,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7736,
+   "completion_tokens": 149,
+   "total_tokens": 7885,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:33:34.049283+00:00",
+ "elapsed_seconds": 3.1004299060441554
+}

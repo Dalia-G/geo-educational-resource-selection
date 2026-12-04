@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep1__entity_structure_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:18:00.410854+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-509aef84-d876-4b97-860b-a5b74991fa3d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R16\", \"R01\", \"R02\"], \"answer\": \"R16 is the MIT OpenCourseWare Linear Algebra course (18.06) whose description explicitly lists matrix theory, systems of equations, vector spaces, determinants, and eigenvalues as emphasized topics.\", \"cited_resource_ids\": [\"R16\"], \"evidence_quotes\": [{\"resource_id\": \"R16\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401080,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3609,
+   "completion_tokens": 141,
+   "total_tokens": 3750,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:18:04.011142+00:00"
+}

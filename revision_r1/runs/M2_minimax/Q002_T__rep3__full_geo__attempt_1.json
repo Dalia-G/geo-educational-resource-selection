@@ -1,0 +1,34 @@
+{
+ "request_id": "Q002_T__rep3__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T11:19:46.484030+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-7d33a555-388d-437a-8b3b-9de7052b2c1e",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R11\", \"R02\", \"R05\"], \"answer\": \"R11, MIT OpenCourseWare 18.06 Linear Algebra, directly matches every topic in the query. Its description states that it is \\\"a basic subject on matrix theory and linear algebra\\\" and explicitly lists \\\"systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\\\" R02 (Principles of Discrete Applied Mathematics) and R05 (Physical Chemistry, which mentions matrix mechanics) are weaker supporting matches.\", \"cited_resource_ids\": [\"R11\"], \"evidence_quotes\": [{\"resource_id\": \"R11\", \"quote\": \"This is a basic subject on matrix theory and linear algebra.\"}, {\"resource_id\": \"R11\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796383198,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4751,
+   "completion_tokens": 203,
+   "total_tokens": 4954,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T11:20:04.204731+00:00"
+}

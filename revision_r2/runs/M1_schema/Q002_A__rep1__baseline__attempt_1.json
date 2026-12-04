@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_A__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:28:44.353629+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-3169cb56-45f2-4a18-9bfa-8be839c0b573",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R04\", \"R15\"], \"answer\": \"Course 18.06: Linear Algebra is the standard introductory linear algebra class. Its description explicitly lists systems of equations, eigenvalues, and positive definite matrices as core topics, matching the query exactly.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401724,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2996,
+   "completion_tokens": 141,
+   "total_tokens": 3137,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:28:48.393540+00:00"
+}

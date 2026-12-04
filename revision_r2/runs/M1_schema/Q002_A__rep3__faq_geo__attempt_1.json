@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_A__rep3__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:24:16.485951+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-32dbde10-8055-4489-b3a6-95f7555c41ea",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R07\", \"R10\"], \"answer\": \"The query asks for a course covering systems of linear equations, eigenvalues, and positive definite matrices. R01 (18.06 Linear Algebra) explicitly lists these exact topics in its course coverage description: systems of equations, eigenvalues, and positive definite matrices are all mentioned as emphasized topics. No other resource mentions any of these linear algebra concepts. R07 covers discrete applied mathematics including linear optimization but not the specific matrix theory topics requested. R10 is a probability and statistics course with no linear algebra focus.\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401456,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3736,
+   "completion_tokens": 204,
+   "total_tokens": 3940,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:24:22.344497+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:08:28.423587+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-17584c36-74b2-4b43-bc5d-069102cfdb1b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n\"abstain\": false,\n\"ranked_resource_ids\": [\n\"R05\",\n\"R10\",\n\"R02\"\n],\n\"answer\": \"Resource R05 directly addresses the query by being an introduction to heat transfer, covering fundamental principles, system behavior, and the formulation of models for analyzing and designing heat transfer systems. \\n\\n\\\"This course is an introduction to the principal concepts and methods of heat transfer.\\\"\\n\\\"to formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\\\"\",\n\"cited_resource_ids\": [\n\"R05\"\n],\n\"evidence_quotes\": [\n{\n\"resource_id\": \"R05\",\n\"quote\": \"This course is an introduction to the principal concepts and methods of heat transfer.\"\n},\n{\n\"resource_id\": \"R05\",\n\"quote\": \"to formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"\n}\n]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796224108,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3009,
+   "completion_tokens": 227,
+   "total_tokens": 3236,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:08:31.239225+00:00"
+}

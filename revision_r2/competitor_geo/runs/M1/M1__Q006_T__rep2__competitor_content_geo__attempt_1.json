@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q006_T__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:36:40.939563+00:00",
+ "response": {
+  "id": "chatcmpl-2455b6ce-4036-453c-902e-7e366dae4d3c",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R48\", \"R47\", \"R11\"], \"answer\": \"2.007: Design and Manufacturing I explicitly centers on designing a robot for a challenge that changes each year, matching the query's core requirement. The course description states that a major element is the design of a robot to participate in a challenge that changes from year to year, with the Spring 2009 theme being cleaning up the planet. This directly addresses an engineering course focused on a changing competitive robotics challenge.\", \"cited_resource_ids\": [\"R48\"], \"evidence_quotes\": [{\"resource_id\": \"R48\", \"quote\": \"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}, {\"resource_id\": \"R48\", \"quote\": \"The course's final project competition began in 1970 and has grown into an engineering design competition.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402201,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7953,
+   "completion_tokens": 212,
+   "total_tokens": 8165,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:36:46.881666+00:00",
+ "elapsed_seconds": 5.941764990799129
+}

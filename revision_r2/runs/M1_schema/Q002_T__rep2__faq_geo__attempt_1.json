@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep2__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:10:47.988268+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-6843b69f-4ea8-4908-8d7c-c6f5da37256d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R01\", \"R03\"], \"answer\": \"18.06 Linear Algebra is explicitly described as a basic subject on matrix theory and linear algebra with emphasis on systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices, directly matching all topics in the query.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400648,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3731,
+   "completion_tokens": 149,
+   "total_tokens": 3880,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:10:52.819055+00:00"
+}

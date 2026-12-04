@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:17:55.371144+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-f60467b1-1922-4123-9152-48555b177723",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R16\", \"R01\", \"R02\"], \"answer\": \"R16 is an MIT undergraduate Linear Algebra course (18.06) whose description explicitly lists matrix theory, systems of equations, vector spaces, determinants, and eigenvalues as core topics. R01 and R02 are probability and discrete mathematics courses that do not cover these linear algebra topics.\", \"cited_resource_ids\": [\"R16\"], \"evidence_quotes\": [{\"resource_id\": \"R16\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401075,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4957,
+   "completion_tokens": 173,
+   "total_tokens": 5130,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:18:00.407561+00:00"
+}

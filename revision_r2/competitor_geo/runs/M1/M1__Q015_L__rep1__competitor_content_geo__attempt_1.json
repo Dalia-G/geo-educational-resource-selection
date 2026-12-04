@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q015_L__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:29:16.991649+00:00",
+ "response": {
+  "id": "chatcmpl-25bddde5-774d-42bc-b225-4b8f66138245",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R19\", \"R15\", \"R47\"], \"answer\": \"R19 is the best match because it is an introductory organic chemistry course explicitly focused on the basic principles needed to understand the structure and reactivity of organic molecules, covering substitution, elimination, and carbonyl chemistry. R15 builds on those principles with advanced stereochemistry, reaction mechanisms, and synthesis methods. R47 provides a broader chemical foundation that includes organic molecules among biological, inorganic, and organic chemistry.\", \"cited_resource_ids\": [\"R19\"], \"evidence_quotes\": [{\"resource_id\": \"R19\", \"quote\": \"5.12 is an introduction to organic chemistry, focusing primarily on the basic principles to understand the structure and reactivity of organic molecules.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401757,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7982,
+   "completion_tokens": 174,
+   "total_tokens": 8156,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:29:31.635257+00:00",
+ "elapsed_seconds": 14.643528153654188
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q013_A__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:12:56.131060+00:00",
+ "response": {
+  "id": "chatcmpl-6a5eb955-7e2e-45a6-9d9b-29f40332703b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R19\", \"R36\", \"R28\"], \"answer\": \"R19 (7.03: Genetics) is the best fit because its description explicitly lists \\\"use of genetic methods to analyze protein function\\\" and \\\"biological variation resulting from recombination, mutation, and selection\\\" as core topics. R36 (7.016: Introductory Biology) and R28 (7.012: Introduction to Biology) also cover genetics and molecular biology but are broader introductory courses.\", \"cited_resource_ids\": [\"R19\"], \"evidence_quotes\": [{\"resource_id\": \"R19\", \"quote\": \"use of genetic methods to analyze protein function, gene regulation, and inherited disease\"}, {\"resource_id\": \"R19\", \"quote\": \"biological variation resulting from recombination, mutation, and selection\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400776,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7965,
+   "completion_tokens": 197,
+   "total_tokens": 8162,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:13:02.854013+00:00",
+ "elapsed_seconds": 6.722826726734638
+}

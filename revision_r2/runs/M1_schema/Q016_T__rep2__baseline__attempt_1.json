@@ -1,0 +1,37 @@
+{
+ "request_id": "Q016_T__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:15:09.288780+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-8fc2efd2-eceb-443f-9b37-4bf20a2962a8",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R13\", \"R16\", \"R02\"], \"answer\": \"R13 (5.61: Physical Chemistry) is explicitly described as an introduction to quantum mechanics for chemists and lists the exact topics in the query: molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry. The course builds intuitive pictures of these quantum-mechanical concepts for chemical applications.\", \"cited_resource_ids\": [\"R13\"], \"evidence_quotes\": [{\"resource_id\": \"R13\", \"quote\": \"This course is an introduction to quantum mechanics for use by chemists. Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400909,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2993,
+   "completion_tokens": 178,
+   "total_tokens": 3171,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:15:12.143158+00:00"
+}

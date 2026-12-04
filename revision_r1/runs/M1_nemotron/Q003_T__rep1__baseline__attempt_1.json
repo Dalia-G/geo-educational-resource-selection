@@ -1,0 +1,37 @@
+{
+ "request_id": "Q003_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:04:18.962464+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-80a301a8-40f3-4a0a-b1c4-a4919694f838",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R18\", \"R13\", \"R08\"],\n  \"answer\": \"R18 (8.01SC: Classical Mechanics) is the first course in the physics curriculum and explicitly covers all the requested topics. Its description states that core concepts—space, time, mass, force, momentum, torque, and angular momentum—were introduced in classical mechanics, and that conservation laws involving energy, momentum, and angular momentum provide a parallel approach to solving problems. The course aims to develop conceptual understanding of these core concepts and the ability to apply the theoretical framework to predict motions of bodies.\",\n  \"cited_resource_ids\": [\"R18\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R18\",\n      \"quote\": \"Historically, a set of core concepts—space, time, mass, force, momentum, torque, and angular momentum—were introduced in classical mechanics in order to solve the most famous physics problem, the motion of the planets.\"\n    },\n    {\n      \"resource_id\": \"R18\",\n      \"quote\": \"Conservation laws involving energy, momentum and angular momentum provided a second parallel approach to solving many of the same problems. In this course, we will investigate both approaches: Force and conservation laws.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223859,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2990,
+   "completion_tokens": 285,
+   "total_tokens": 3275,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:04:26.681543+00:00"
+}

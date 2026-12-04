@@ -1,0 +1,37 @@
+{
+ "request_id": "Q017_T__rep1__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:32:15.550304+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-e7781fce-b302-48cf-b094-3ad634dd5625",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R13\", \"R09\", \"R17\"], \"answer\": \"2.001 Mechanics & Materials I is a Mechanical Engineering course that explicitly introduces the mechanics of solids, structural deformation, internal forces, and material properties. Its description states it emphasizes the geometry of motion and/or deformation of structures, the forces on and within structures, and physical aspects including material properties that quantify relations between forces and motions or deformation. This matches the query's core topics directly.\", \"cited_resource_ids\": [\"R13\"], \"evidence_quotes\": [{\"resource_id\": \"R13\", \"quote\": \"This course provides an introduction to the mechanics of solids with applications to science and engineering. It emphasizes three essential features of mechanics analyses: the geometry of motion and/or deformation of structures and conditions of geometric fit; the forces on and within structures and assemblages; and physical aspects of structural systems, including material properties, that quantify relations between forces and motions or deformation.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401935,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3731,
+   "completion_tokens": 217,
+   "total_tokens": 3948,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:32:19.619543+00:00"
+}

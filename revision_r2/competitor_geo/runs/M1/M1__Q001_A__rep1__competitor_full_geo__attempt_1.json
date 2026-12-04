@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q001_A__rep1__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:33:22.621422+00:00",
+ "response": {
+  "id": "chatcmpl-149e2f65-5c22-47f7-9007-2f70b6f9aed7",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R03\", \"R26\", \"R21\"], \"answer\": \"R03 is an introductory computer science course using Python, designed for students with little to no programming experience. It explicitly aims to provide an understanding of how computation solves problems and to build confidence in writing small, useful programs, matching the query's request for an introductory course on computation and program building.\", \"cited_resource_ids\": [\"R03\"], \"evidence_quotes\": [{\"resource_id\": \"R03\", \"quote\": \"This subject is aimed at students with little to no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems. It also aims to help students, regardless of their major, feel justifiably confident in their ability to write simple programs that allow them to accomplish useful goals.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402002,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7843,
+   "completion_tokens": 189,
+   "total_tokens": 8032,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:33:32.444732+00:00",
+ "elapsed_seconds": 9.82323606312275
+}

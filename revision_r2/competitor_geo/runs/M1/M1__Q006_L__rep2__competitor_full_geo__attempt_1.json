@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q006_L__rep2__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:32:31.320200+00:00",
+ "response": {
+  "id": "chatcmpl-dc1a0a99-39bf-4b7e-8e4e-49ff3a05f4d1",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R30\", \"R41\", \"R43\"], \"answer\": \"R30 (2.007: Design and Manufacturing I) is explicitly described as a first subject in engineering design where a major element is the design of a robot to participate in a yearly hands-on challenge, directly matching the user's goal of building a robot for a practical challenge.\", \"cited_resource_ids\": [\"R30\"], \"evidence_quotes\": [{\"resource_id\": \"R30\", \"quote\": \"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}, {\"resource_id\": \"R30\", \"quote\": \"This course is a first subject in engineering design. It exposes students to engineering design material, challenges students to think deeply, and provides skills useful in professional practice.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401951,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7844,
+   "completion_tokens": 194,
+   "total_tokens": 8038,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:32:34.703138+00:00",
+ "elapsed_seconds": 3.382858549244702
+}

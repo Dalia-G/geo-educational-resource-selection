@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q018_T__rep1__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:20:15.729846+00:00",
+ "response": {
+  "id": "chatcmpl-8ded09ee-9eda-477f-870e-46dbb13855ce",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R25\", \"R48\", \"R09\"], \"answer\": \"R25 (2.051: Introduction to Heat Transfer) directly matches the query. It is a Mechanical Engineering course whose stated objectives are to develop the fundamental principles and laws of heat transfer, explore their implications for system behavior, formulate analytical models to study and design heat-transfer systems, and build problem-solving skills for real-world thermal engineering practice.\", \"cited_resource_ids\": [\"R25\"], \"evidence_quotes\": [{\"resource_id\": \"R25\", \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"}, {\"resource_id\": \"R25\", \"quote\": \"formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401216,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7842,
+   "completion_tokens": 192,
+   "total_tokens": 8034,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:20:19.236158+00:00",
+ "elapsed_seconds": 3.506182603072375
+}

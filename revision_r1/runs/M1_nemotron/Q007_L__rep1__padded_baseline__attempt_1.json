@@ -1,0 +1,37 @@
+{
+ "request_id": "Q007_L__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:57:56.489816+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-a34c0312-b2e3-47fb-ae4c-d4512ba97a59",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R01\", \"R17\", \"R05\"],\n  \"answer\": \"6.006: Introduction to Algorithms is the most direct match for learning how to choose and analyze algorithms and data structures for computational problems. The course description explicitly states it covers mathematical modeling of computational problems, common algorithms, algorithmic paradigms, and data structures, with emphasis on performance measures and analysis techniques.\",\n  \"cited_resource_ids\": [\"R01\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R01\",\n      \"quote\": \"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\"\n    },\n    {\n      \"resource_id\": \"R01\",\n      \"quote\": \"It emphasizes the relationship between algorithms and programming and introduces basic performance measures and analysis techniques for these problems.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223476,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4506,
+   "completion_tokens": 212,
+   "total_tokens": 4718,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:58:01.057023+00:00"
+}

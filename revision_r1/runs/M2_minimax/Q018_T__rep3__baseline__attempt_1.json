@@ -1,0 +1,34 @@
+{
+ "request_id": "Q018_T__rep3__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-03T10:30:40.148587+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-233e1cf5-3c7d-4353-a4e1-22d028b19802",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\":false,\"ranked_resource_ids\":[\"R09\",\"R16\",\"R12\"],\"answer\":\"R09, 2.051: Introduction to Heat Transfer, is the direct match. It introduces heat-transfer principles and methods, examines their implications for system behavior, and teaches students to formulate models for analyzing and designing heat-transfer systems. It also emphasizes practical engineering problem-solving. R16 and R12 are weaker supporting options because they cover related mechanical engineering and physical-science foundations, but neither focuses on thermal-system design.\",\"cited_resource_ids\":[\"R09\"],\"evidence_quotes\":[{\"resource_id\":\"R09\",\"quote\":\"This course is an introduction to the principal concepts and methods of heat transfer.\"},{\"resource_id\":\"R09\",\"quote\":\"to formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796293851,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2929,
+   "completion_tokens": 173,
+   "total_tokens": 3102,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-03T10:30:55.844664+00:00"
+}

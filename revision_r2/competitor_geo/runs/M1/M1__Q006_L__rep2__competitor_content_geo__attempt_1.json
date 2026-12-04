@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q006_L__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:31:48.891916+00:00",
+ "response": {
+  "id": "chatcmpl-6c1157fc-e03a-4c8b-8bca-498d0b91738b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R30\", \"R41\", \"R43\"], \"answer\": \"2.007 Design and Manufacturing I (R30) is the best match because it is explicitly described as a first subject in engineering design where a major element is the design of a robot to participate in a hands‑on challenge that changes each year, culminating in a final project competition. This directly aligns with the goal of developing practical engineering design skills by building a robot for a hands‑on challenge.\", \"cited_resource_ids\": [\"R30\"], \"evidence_quotes\": [{\"resource_id\": \"R30\", \"quote\": \"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}, {\"resource_id\": \"R30\", \"quote\": \"The course’s final project competition began in 1970 and has grown into an engineering design competition.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401909,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7964,
+   "completion_tokens": 209,
+   "total_tokens": 8173,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:31:54.199234+00:00",
+ "elapsed_seconds": 5.307219031732529
+}

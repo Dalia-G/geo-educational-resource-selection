@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q015_L__rep2__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:21:56.344247+00:00",
+ "response": {
+  "id": "chatcmpl-05725933-f8c9-40d1-96b5-0062964f23b5",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R25\", \"R12\", \"R13\"], \"answer\": \"R25 (5.12 Organic Chemistry I) is the most direct match because it is explicitly described as an introduction to organic chemistry focusing on the basic principles to understand the structure and reactivity of organic molecules. The course emphasizes substitution and elimination reactions and carbonyl chemistry, which are core to how organic molecules are structured and how they react.\", \"cited_resource_ids\": [\"R25\"], \"evidence_quotes\": [{\"resource_id\": \"R25\", \"quote\": \"5.12 is an introduction to organic chemistry, focusing primarily on the basic principles to understand the structure and reactivity of organic molecules.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401316,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7834,
+   "completion_tokens": 161,
+   "total_tokens": 7995,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:22:04.319565+00:00",
+ "elapsed_seconds": 7.974868176970631
+}

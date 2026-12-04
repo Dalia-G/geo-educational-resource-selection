@@ -1,0 +1,37 @@
+{
+ "request_id": "Q001_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:23:37.141474+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-edf6cdf8-cc24-4d88-a6b8-bd2aefce6094",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R11\", \"R10\"], \"answer\": \"R02 (6.0001) is explicitly designed for students with little or no programming experience and teaches Python 3.5 to build computational problem-solving skills. The description states it aims to provide an understanding of the role computation can play in solving problems and confidence to write small programs. R11 and R10 are included as weaker secondary matches because they are also EECS courses covering algorithms and data structures, but they are not introductory Python courses.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"6.0001 Introduction to Computer Science and Programming in Python is intended for students with little or no programming experience.\"}, {\"resource_id\": \"R02\", \"quote\": \"It aims to provide students with an understanding of the role computation can play in solving problems and to help students, regardless of their major, feel justifiably confident of their ability to write small programs that allow them to accomplish useful goals.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401417,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2987,
+   "completion_tokens": 248,
+   "total_tokens": 3235,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:23:44.809097+00:00"
+}

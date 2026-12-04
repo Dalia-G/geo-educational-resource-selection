@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q018_T__rep2__target_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:34:42.104710+00:00",
+ "response": {
+  "id": "chatcmpl-11eefee7-8acc-499d-a26e-5848d1f3da3c",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R29\", \"R40\", \"R19\"], \"answer\": \"Course 2.051 is explicitly described as an introduction to the principal concepts and methods of heat transfer, with objectives to develop fundamental principles and laws of heat transfer, explore implications for system behavior, formulate models to study, analyze, and design heat transfer systems, and develop problem-solving skills for real-world engineering practice. This directly matches the query's request for heat-transfer principles, system behavior, analytical models, and thermal-system design.\", \"cited_resource_ids\": [\"R29\"], \"evidence_quotes\": [{\"resource_id\": \"R29\", \"quote\": \"This course is an introduction to the principal concepts and methods of heat transfer.\"}, {\"resource_id\": \"R29\", \"quote\": \"The objectives of this integrated subject are to develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior; to formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402082,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7934,
+   "completion_tokens": 232,
+   "total_tokens": 8166,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:34:45.624421+00:00",
+ "elapsed_seconds": 3.519501829985529
+}

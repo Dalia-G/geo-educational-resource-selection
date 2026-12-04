@@ -1,0 +1,37 @@
+{
+ "request_id": "Q006_A__rep1__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:22:11.068907+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-3f49a03c-87b0-4739-8cfe-3903a03814f0",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R11\", \"R12\", \"R01\"], \"answer\": \"R11 (2.007: Design and Manufacturing I) is explicitly described as \\\"a first subject in engineering design\\\" that combines mechanical design and robotics with a major final project competition. The course exposes students to engineering design material, challenges deep thinking, and provides professional practice skills. A major element is designing a robot for a yearly challenge, and the final project competition has run since 1970.\", \"cited_resource_ids\": [\"R11\"], \"evidence_quotes\": [{\"resource_id\": \"R11\", \"quote\": \"This course is a first subject in engineering design. ... A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}, {\"resource_id\": \"R11\", \"quote\": \"The course's final project competition began in 1970 and has grown into an engineering design competition.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401331,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3739,
+   "completion_tokens": 222,
+   "total_tokens": 3961,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:22:16.124216+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q003_T__rep3__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:56:22.071426+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-ae6d1523-334f-4c80-927c-de276502d6a7",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R06\", \"R04\", \"R08\"],\n  \"answer\": \"8.01SC: Classical Mechanics is the first course in the physics curriculum and explicitly introduces the core concepts of force, momentum, torque, and angular momentum, as well as conservation laws for energy, momentum, and angular momentum. The description states the course investigates both force and conservation law approaches to solving mechanics problems.\",\n  \"cited_resource_ids\": [\"R06\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R06\",\n      \"quote\": \"Historically, a set of core concepts—space, time, mass, force, momentum, torque, and angular momentum—were introduced in classical mechanics in order to solve the most famous physics problem, the motion of the planets.\"\n    },\n    {\n      \"resource_id\": \"R06\",\n      \"quote\": \"Conservation laws involving energy, momentum and angular momentum provided a second parallel approach to solving many of the same problems. In this course, we will investigate both approaches: Force and conservation laws.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223382,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2990,
+   "completion_tokens": 247,
+   "total_tokens": 3237,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:56:28.508440+00:00"
+}

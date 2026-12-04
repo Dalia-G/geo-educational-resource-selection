@@ -1,0 +1,37 @@
+{
+ "request_id": "Q016_T__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:36:28.422647+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-8c6f6ced-24f7-4e43-a3e6-cccb52d13974",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R13\", \"R16\", \"R02\"], \"answer\": \"R13 is the most relevant course as it explicitly covers all the requested topics: quantum mechanics, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry. It is designed as an introduction to quantum mechanics for chemists. For instance, it covers: \\\"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\\\"\", \"cited_resource_ids\": [\"R13\"], \"evidence_quotes\": [{\"resource_id\": \"R13\", \"quote\": \"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\"}, {\"resource_id\": \"R13\", \"quote\": \"This course is an introduction to quantum mechanics for use by chemists.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796222188,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3008,
+   "completion_tokens": 216,
+   "total_tokens": 3224,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:36:31.370529+00:00"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "schedule": "schedule_nemotron_324.csv",
+ "schedule_sha256": "cb33951c1c3eb7f4d94240d1a6c9d0ea5997e94185f8503b563c6beedb24be7e",
+ "params": {
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "runner_sha256": "9253cc14a32b5ddbb772abeed826ebeb8d1dea734051d7ee14a31f0b5b01e6ff",
+ "started_utc": "2026-12-02T14:22:38.439900+00:00",
+ "runner_versions": [
+  "9253cc14a32b5ddbb772abeed826ebeb8d1dea734051d7ee14a31f0b5b01e6ff",
+  "489786270646ff85ac66affa2e1e6e8dfe2eabdd1665263ca49674c587d98e1e"
+ ]
+}

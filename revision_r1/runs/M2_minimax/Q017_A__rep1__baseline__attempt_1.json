@@ -1,0 +1,34 @@
+{
+ "request_id": "Q017_A__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T12:58:54.768071+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-293e1ac8-5891-4dcc-a0b8-e118bbd0beba",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R18\", \"R14\", \"R03\"], \"answer\": \"R18, 2.001: Mechanics & Materials I, is the appropriate course. It directly covers the geometry of structural deformation, forces within structures, and material properties relating forces to deformation—matching the query's three central areas. R14 is a weaker alternative focused on heat transfer, while R03 provides foundational classical mechanics, including force, momentum, and motion.\", \"cited_resource_ids\": [\"R18\"], \"evidence_quotes\": [{\"resource_id\": \"R18\", \"quote\": \"It emphasizes three essential features of mechanics analyses: the geometry of motion and/or deformation of structures and conditions of geometric fit; the forces on and within structures and assemblages; and physical aspects of structural systems, including material properties, that quantify relations between forces and motions or deformation.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796389171,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2933,
+   "completion_tokens": 186,
+   "total_tokens": 3119,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T12:59:38.837869+00:00"
+}

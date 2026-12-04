@@ -1,0 +1,110 @@
+[
+ {
+  "doc": "DOC_001",
+  "baseline_words": 98,
+  "full_geo_words": 179,
+  "padded_words": 182
+ },
+ {
+  "doc": "DOC_002",
+  "baseline_words": 51,
+  "full_geo_words": 117,
+  "padded_words": 117
+ },
+ {
+  "doc": "DOC_003",
+  "baseline_words": 140,
+  "full_geo_words": 206,
+  "padded_words": 206
+ },
+ {
+  "doc": "DOC_004",
+  "baseline_words": 127,
+  "full_geo_words": 210,
+  "padded_words": 211
+ },
+ {
+  "doc": "DOC_005",
+  "baseline_words": 158,
+  "full_geo_words": 248,
+  "padded_words": 242
+ },
+ {
+  "doc": "DOC_006",
+  "baseline_words": 98,
+  "full_geo_words": 172,
+  "padded_words": 164
+ },
+ {
+  "doc": "DOC_007",
+  "baseline_words": 70,
+  "full_geo_words": 147,
+  "padded_words": 154
+ },
+ {
+  "doc": "DOC_008",
+  "baseline_words": 96,
+  "full_geo_words": 177,
+  "padded_words": 180
+ },
+ {
+  "doc": "DOC_009",
+  "baseline_words": 47,
+  "full_geo_words": 116,
+  "padded_words": 113
+ },
+ {
+  "doc": "DOC_010",
+  "baseline_words": 69,
+  "full_geo_words": 150,
+  "padded_words": 153
+ },
+ {
+  "doc": "DOC_011",
+  "baseline_words": 109,
+  "full_geo_words": 185,
+  "padded_words": 193
+ },
+ {
+  "doc": "DOC_012",
+  "baseline_words": 77,
+  "full_geo_words": 145,
+  "padded_words": 143
+ },
+ {
+  "doc": "DOC_013",
+  "baseline_words": 77,
+  "full_geo_words": 147,
+  "padded_words": 143
+ },
+ {
+  "doc": "DOC_014",
+  "baseline_words": 76,
+  "full_geo_words": 150,
+  "padded_words": 142
+ },
+ {
+  "doc": "DOC_015",
+  "baseline_words": 63,
+  "full_geo_words": 130,
+  "padded_words": 129
+ },
+ {
+  "doc": "DOC_016",
+  "baseline_words": 63,
+  "full_geo_words": 129,
+  "padded_words": 129
+ },
+ {
+  "doc": "DOC_017",
+  "baseline_words": 87,
+  "full_geo_words": 164,
+  "padded_words": 171
+ },
+ {
+  "doc": "DOC_018",
+  "baseline_words": 95,
+  "full_geo_words": 163,
+  "padded_words": 161
+ }
+]

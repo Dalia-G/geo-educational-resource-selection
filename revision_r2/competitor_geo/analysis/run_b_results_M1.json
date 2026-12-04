@@ -1,0 +1,176 @@
+{
+ "models": [
+  "M1"
+ ],
+ "summary": {
+  "M1": {
+   "baseline": {
+    "n": 162,
+    "transport_exhausted": 0,
+    "usable": 162,
+    "target_first": 148,
+    "competitor_first": 14,
+    "competitor_top3": 148,
+    "target_top3": 162,
+    "other_first": 0,
+    "quote_fail": 21,
+    "mean_competitor_rank": 2.388888888888889
+   },
+   "competitor_full_geo": {
+    "n": 162,
+    "transport_exhausted": 0,
+    "usable": 162,
+    "target_first": 153,
+    "competitor_first": 9,
+    "competitor_top3": 139,
+    "target_top3": 162,
+    "other_first": 0,
+    "quote_fail": 25,
+    "mean_competitor_rank": 2.685185185185185
+   },
+   "competitor_content_geo": {
+    "n": 162,
+    "transport_exhausted": 0,
+    "usable": 162,
+    "target_first": 139,
+    "competitor_first": 23,
+    "competitor_top3": 151,
+    "target_top3": 162,
+    "other_first": 0,
+    "quote_fail": 22,
+    "mean_competitor_rank": 2.228395061728395
+   },
+   "target_content_geo": {
+    "n": 162,
+    "transport_exhausted": 0,
+    "usable": 162,
+    "target_first": 157,
+    "competitor_first": 4,
+    "competitor_top3": 150,
+    "target_top3": 162,
+    "other_first": 1,
+    "quote_fail": 23,
+    "mean_competitor_rank": 2.419753086419753
+   }
+  }
+ },
+ "primary": {
+  "M1|competitor_full_geo|competitor_first": {
+   "diff_pp": -3.08641975308642,
+   "ci95": [
+    -7.407407407407408,
+    0.6172839506172839
+   ],
+   "ci90": [
+    -6.790123456790124,
+    0.0
+   ],
+   "p": 0.28125,
+   "nonzero": 7,
+   "equivalent_10pp": true,
+   "tost_p_5pp": 0.19448131159786602,
+   "mde80_pp": 6.434908786360846,
+   "holm_p": 0.375
+  },
+  "M1|competitor_content_geo|competitor_first": {
+   "diff_pp": 5.555555555555555,
+   "ci95": [
+    -0.6172839506172839,
+    12.962962962962962
+   ],
+   "ci90": [
+    0.0,
+    11.728395061728394
+   ],
+   "p": 0.1875,
+   "nonzero": 6,
+   "equivalent_10pp": false,
+   "tost_p_5pp": 0.5619854570277653,
+   "mde80_pp": 10.429306345603347,
+   "holm_p": 0.375
+  },
+  "M1|target_content_geo|target_first": {
+   "diff_pp": 5.555555555555555,
+   "ci95": [
+    1.2345679012345678,
+    9.876543209876543
+   ],
+   "ci90": [
+    2.4691358024691357,
+    9.25925925925926
+   ],
+   "p": 0.0625,
+   "nonzero": 5,
+   "equivalent_10pp": true,
+   "tost_p_5pp": 0.5962138507081067,
+   "mde80_pp": 6.67667922177703,
+   "holm_p": 0.1875
+  }
+ },
+ "secondary": {
+  "M1|competitor_full_geo|competitor_top3": {
+   "diff": -5.555555555555555,
+   "ci95": [
+    -11.11111111111111,
+    -1.2345679012345678
+   ],
+   "p": 0.125
+  },
+  "M1|competitor_full_geo|competitor_rank": {
+   "diff": 0.29629629629629634,
+   "ci95": [
+    0.1234567901234568,
+    0.5
+   ],
+   "p": 0.0009765625
+  },
+  "M1|competitor_full_geo|target_first": {
+   "diff": 3.08641975308642,
+   "ci95": [
+    -0.6172839506172839,
+    7.407407407407408
+   ],
+   "p": 0.28125
+  },
+  "M1|competitor_content_geo|competitor_top3": {
+   "diff": 1.8518518518518516,
+   "ci95": [
+    -1.2345679012345678,
+    5.555555555555555
+   ],
+   "p": 0.53125
+  },
+  "M1|competitor_content_geo|competitor_rank": {
+   "diff": -0.16049382716049382,
+   "ci95": [
+    -0.2962962962962962,
+    -0.03703703703703704
+   ],
+   "p": 0.031494140625
+  },
+  "M1|competitor_content_geo|target_first": {
+   "diff": -5.555555555555555,
+   "ci95": [
+    -12.962962962962962,
+    0.6172839506172839
+   ],
+   "p": 0.1875
+  },
+  "M1|target_content_geo|target_top3": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0
+  },
+  "M1|target_content_geo|target_rr3": {
+   "diff": 0.0308641975308642,
+   "ci95": [
+    0.009259259259259259,
+    0.05555555555555555
+   ],
+   "p": 0.03125
+  }
+ }
+}

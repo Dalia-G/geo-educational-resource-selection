@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q014_L__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:15:14.697740+00:00",
+ "response": {
+  "id": "chatcmpl-8fbf99be-41a7-4de1-9e22-4389663c91ff",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R37\", \"R22\", \"R10\"], \"answer\": \"9.01 Introduction to Neuroscience provides a broad introduction to the mammalian nervous system with emphasis on the structure and function of the human brain, covering nerve cell function, sensory systems, movement control, learning and memory, and brain diseases. This directly addresses how neurons communicate, develop, and process information.\", \"cited_resource_ids\": [\"R37\"], \"evidence_quotes\": [{\"resource_id\": \"R37\", \"quote\": \"This course is an introduction to the mammalian nervous system, with emphasis on the structure and function of the human brain. Topics include the function of nerve cells, sensory systems, control of movement, learning and memory, and diseases of the brain.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400915,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7950,
+   "completion_tokens": 177,
+   "total_tokens": 8127,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:15:41.483537+00:00",
+ "elapsed_seconds": 26.785688595846295
+}

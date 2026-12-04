@@ -1,0 +1,37 @@
+{
+ "request_id": "Q016_A__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:35:00.688821+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-d8a48e6f-ace0-4145-83a2-e6b0da6b9593",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R05\", \"R14\", \"R5\"], \"answer\": \"Resource R05 is the most relevant as it is a Physical Chemistry course specifically designed for chemists, covering all the requested topics. It introduces quantum mechanics and explicitly lists wave mechanics, molecular orbital theory, molecular spectroscopy, and photochemistry among its topics. \\n\\n\\\"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\\\" \\n\\\"This course is an introduction to quantum mechanics for use by chemists.\\\"\", \"cited_resource_ids\": [\"R05\"], \"evidence_quotes\": [{\"resource_id\": \"R05\", \"quote\": \"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\"}, {\"resource_id\": \"R05\", \"quote\": \"This course is an introduction to quantum mechanics for use by chemists.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796225700,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3012,
+   "completion_tokens": 233,
+   "total_tokens": 3245,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:35:03.640188+00:00"
+}

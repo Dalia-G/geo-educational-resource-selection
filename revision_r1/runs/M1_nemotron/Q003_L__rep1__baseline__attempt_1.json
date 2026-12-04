@@ -1,0 +1,37 @@
+{
+ "request_id": "Q003_L__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:37:33.638411+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-34247e68-e917-44f1-bf3d-3d390c2d02a5",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R04\", \"R02\", \"R12\"],\n  \"answer\": \"R04 (8.01SC: Classical Mechanics) is the most relevant course because it explicitly covers the use of forces and conservation laws—energy, momentum, and angular momentum—to describe and predict the motion of physical bodies. The description states that the course investigates both force-based and conservation-law approaches to solve problems of planetary motion and other mechanical phenomena, matching the query's central need directly.\",\n  \"cited_resource_ids\": [\"R04\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R04\",\n      \"quote\": \"Conservation laws involving energy, momentum and angular momentum provided a second parallel approach to solving many of the same problems. In this course, we will investigate both approaches: Force and conservation laws.\"\n    },\n    {\n      \"resource_id\": \"R04\",\n      \"quote\": \"Our goal is to develop a conceptual understanding of the core concepts... and an ability to apply the theoretical framework to describe and predict the motions of bodies.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796222253,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2995,
+   "completion_tokens": 247,
+   "total_tokens": 3242,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:37:40.620738+00:00"
+}

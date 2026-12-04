@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q018_L__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:36:21.290845+00:00",
+ "response": {
+  "id": "chatcmpl-bf61cfb2-80ac-4951-bc67-6872a682b25d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R45\", \"R41\", \"R29\"], \"answer\": \"R45 (2.051: Introduction to Heat Transfer) directly addresses how heat moves through systems and how to analyze and design thermal equipment. It develops the fundamental principles and laws of heat transfer, formulates models to study, analyze, and design heat transfer systems, and builds problem‑solving skills for real‑world engineering practice.\", \"cited_resource_ids\": [\"R45\"], \"evidence_quotes\": [{\"resource_id\": \"R45\", \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior; to formulate the models necessary to study, analyze and design heat transfer systems\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402181,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7944,
+   "completion_tokens": 172,
+   "total_tokens": 8116,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:36:29.991364+00:00",
+ "elapsed_seconds": 8.700427677016705
+}

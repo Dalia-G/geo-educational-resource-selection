@@ -1,0 +1,10 @@
+{
+ "request_id": "M2__Q010_L__rep3__baseline",
+ "attempt": 1,
+ "status": "transient_error",
+ "started_utc": "2026-12-04T16:31:35.464482+00:00",
+ "http_status": 502,
+ "error_body": "",
+ "finished_utc": "2026-12-04T16:33:15.760903+00:00",
+ "elapsed_seconds": 100.29632777394727
+}

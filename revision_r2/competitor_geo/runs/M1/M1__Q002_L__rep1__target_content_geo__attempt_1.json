@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_L__rep1__target_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:26:38.156984+00:00",
+ "response": {
+  "id": "chatcmpl-5927d372-0cf7-404c-9c26-d1fc1b483426",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R16\", \"R29\", \"R10\"], \"answer\": \"The query asks for a course on matrix-based methods useful across scientific and technical disciplines. Resource R16, 18.06 Linear Algebra, is explicitly described as a basic subject on matrix theory and linear algebra with emphasis on topics useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices. This directly matches the request for broadly applicable matrix methods. R29 (18.065) also covers matrix methods but focuses on data analysis, signal processing, and machine learning, making it more specialized. R10 (18.700) offers a more theoretical, proof-based treatment of linear algebra, which may be less oriented toward cross-disciplinary application.\", \"cited_resource_ids\": [\"R16\"], \"evidence_quotes\": [{\"resource_id\": \"R16\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401598,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7942,
+   "completion_tokens": 262,
+   "total_tokens": 8204,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:26:45.169690+00:00",
+ "elapsed_seconds": 7.012623048853129
+}

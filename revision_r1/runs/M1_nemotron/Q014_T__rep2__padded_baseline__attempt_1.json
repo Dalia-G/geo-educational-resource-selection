@@ -1,0 +1,37 @@
+{
+ "request_id": "Q014_T__rep2__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:29:01.521002+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-b5931679-8e5a-490f-8f19-54748e0fe96b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R17\", \"R18\", \"R16\"],\n  \"answer\": \"7.29J Cellular Neurobiology directly introduces the structure and function of the nervous system with emphasis on cellular properties of neurons and excitable cells, covering synaptic transmission, neurochemistry, and information integration. 7.012 Introduction to Biology includes neurobiology among its core topics but covers broader fundamentals. 7.03 Genetics focuses on genetic principles applied to biological function, including some neurobiology context.\",\n  \"cited_resource_ids\": [\"R17\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R17\",\n      \"quote\": \"This course serves as an introduction to the structure and function of the nervous system. Emphasis is placed on the cellular properties of neurons and other excitable cells.\"\n    },\n    {\n      \"resource_id\": \"R17\",\n      \"quote\": \"Topics covered include the structure and biophysical properties of excitable cells, synaptic transmission, neurochemistry, neurodevelopment, and the integration of information in simple systems and the visual system.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221741,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4504,
+   "completion_tokens": 257,
+   "total_tokens": 4761,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:29:08.388809+00:00"
+}

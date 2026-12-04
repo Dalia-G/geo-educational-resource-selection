@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q018_T__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:34:16.749520+00:00",
+ "response": {
+  "id": "chatcmpl-532f8b92-4c1e-4109-8595-39d09010e89a",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R29\", \"R44\", \"R19\"], \"answer\": \"R29 is a dedicated heat-transfer course that explicitly covers fundamental principles and laws of heat transfer, system behavior, analytical modeling, and design of heat-transfer systems, matching all elements of the query.\", \"cited_resource_ids\": [\"R29\"], \"evidence_quotes\": [{\"resource_id\": \"R29\", \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"}, {\"resource_id\": \"R29\", \"quote\": \"formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402057,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7939,
+   "completion_tokens": 161,
+   "total_tokens": 8100,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:34:20.043142+00:00",
+ "elapsed_seconds": 3.293499407824129
+}

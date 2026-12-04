@@ -1,0 +1,37 @@
+{
+ "request_id": "Q003_T__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:28:16.268263+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-3ea40c21-3f19-4cee-aea2-8fc99da60c77",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R18\", \"R13\", \"R08\"], \"answer\": \"R18 is the MIT Physics course 'Classical Mechanics' (8.01SC) whose description explicitly lists the core concepts of force, momentum, torque, angular momentum, and conservation laws involving energy, momentum, and angular momentum as the central topics of the course.\", \"cited_resource_ids\": [\"R18\"], \"evidence_quotes\": [{\"resource_id\": \"R18\", \"quote\": \"Historically, a set of core concepts—space, time, mass, force, momentum, torque, and angular momentum—were introduced in classical mechanics\"}, {\"resource_id\": \"R18\", \"quote\": \"Conservation laws involving energy, momentum and angular momentum provided a second parallel approach to solving many of the same problems\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401696,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4956,
+   "completion_tokens": 188,
+   "total_tokens": 5144,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:28:19.733727+00:00"
+}

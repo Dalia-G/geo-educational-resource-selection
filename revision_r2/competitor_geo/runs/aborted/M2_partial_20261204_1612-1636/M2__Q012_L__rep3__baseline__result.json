@@ -1,0 +1,16 @@
+{
+ "schedule": {
+  "request_id": "M2__Q012_L__rep3__baseline",
+  "model_label": "M2",
+  "block_id": "Q012_L__rep3",
+  "query_id": "Q012_L",
+  "repetition": "3",
+  "condition": "baseline",
+  "target_doc_id": "DOC_012",
+  "competitor_doc_id": "DOC_032",
+  "order_in_block": "3",
+  "sequence": "19"
+ },
+ "status": "transport_exhausted",
+ "attempts": 4
+}

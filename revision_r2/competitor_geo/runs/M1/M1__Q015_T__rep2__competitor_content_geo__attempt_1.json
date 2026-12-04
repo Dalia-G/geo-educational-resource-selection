@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q015_T__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:20:29.772445+00:00",
+ "response": {
+  "id": "chatcmpl-21f7a3dd-95cd-4ff2-b1c1-8059458d957b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R47\", \"R18\", \"R01\"], \"answer\": \"5.12 Organic Chemistry I directly matches the query's topics: it introduces organic molecular structure and reactivity, emphasizes substitution and elimination reactions and carbonyl group chemistry, and includes an introduction to aromatic compounds. The course description explicitly lists these areas as its focus. 5.13 Organic Chemistry II continues with structure identification, advanced stereochemistry, reaction mechanisms, and synthesis, making it a natural follow‑up. 5.112 Principles of Chemical Science covers organic chemistry applications among other topics but is a broader introductory chemistry course.\", \"cited_resource_ids\": [\"R47\"], \"evidence_quotes\": [{\"resource_id\": \"R47\", \"quote\": \"5.12 is an introduction to organic chemistry, focusing primarily on the basic principles to understand the structure and reactivity of organic molecules. Emphasis is on substitution and elimination reactions and chemistry of the carbonyl group. The course also provides an introduction to the chemistry of aromatic compounds.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401230,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7980,
+   "completion_tokens": 229,
+   "total_tokens": 8209,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:20:37.473861+00:00",
+ "elapsed_seconds": 7.701309225987643
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q008_T__rep1__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:31:02.790524+00:00",
+ "response": {
+  "id": "chatcmpl-30da1a1c-cb46-4aff-a906-8e72d90dbaa9",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R29\", \"R33\", \"R06\"], \"answer\": \"6.830 (R29) is a graduate/undergraduate database systems course that explicitly covers the relational algebra and data model, schema normalization, query optimization, and transactions, matching all five topics in the query.\", \"cited_resource_ids\": [\"R29\"], \"evidence_quotes\": [{\"resource_id\": \"R29\", \"quote\": \"focusing on basics such as the relational algebra and data model, schema normalization, query optimization, and transactions\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401863,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7849,
+   "completion_tokens": 134,
+   "total_tokens": 7983,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:31:05.815748+00:00",
+ "elapsed_seconds": 3.0248855212703347
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q001_T__rep2__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:49:39.059252+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-e1470e73-efbf-4b3b-a2cf-595fa64a9b92",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R17\", \"R07\", \"R01\"],\n  \"answer\": \"R17 is the only course explicitly designed for beginners with little or no programming experience, using Python 3.5 to teach computational problem solving. The description states it aims to provide understanding of the role computation can play in solving problems and confidence to write small programs to accomplish useful goals. R07 covers algorithms and programming relationships but assumes more background. R01 is a graduate-level database course requiring prior systems knowledge.\",\n  \"cited_resource_ids\": [\"R17\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R17\",\n      \"quote\": \"intended for students with little or no programming experience\"\n    },\n    {\n      \"resource_id\": \"R17\",\n      \"quote\": \"provide students with an understanding of the role computation can play in solving problems\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796222979,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4497,
+   "completion_tokens": 211,
+   "total_tokens": 4708,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:49:44.845951+00:00"
+}

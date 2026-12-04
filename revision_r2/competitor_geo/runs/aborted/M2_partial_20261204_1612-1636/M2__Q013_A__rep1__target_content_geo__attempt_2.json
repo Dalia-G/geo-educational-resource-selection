@@ -1,0 +1,10 @@
+{
+ "request_id": "M2__Q013_A__rep1__target_content_geo",
+ "attempt": 2,
+ "status": "transient_error",
+ "started_utc": "2026-12-04T16:20:10.232349+00:00",
+ "http_status": 502,
+ "error_body": "",
+ "finished_utc": "2026-12-04T16:21:50.655288+00:00",
+ "elapsed_seconds": 100.42249698797241
+}

@@ -1,0 +1,34 @@
+{
+ "request_id": "Q018_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T11:56:08.805405+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-f4c0c515-bbae-4a16-91cf-5bae957a4fb8",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R05\", \"R09\", \"R02\"], \"answer\": \"R05, 2.051: Introduction to Heat Transfer, is the direct match. It is an undergraduate Mechanical Engineering course covering heat-transfer principles and laws, their implications for system behavior, and the models used to analyze and design heat-transfer systems. Its stated objectives closely match every element of the query. R09 is a weaker alternative because it includes thermodynamics among its chemistry topics, and R02 is another engineering course with systems and design relevance, but neither description mentions heat transfer or thermal-system modeling.\", \"cited_resource_ids\": [\"R05\"], \"evidence_quotes\": [{\"resource_id\": \"R05\", \"quote\": \"This course is an introduction to the principal concepts and methods of heat transfer.\"}, {\"resource_id\": \"R05\", \"quote\": \"to develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior; to formulate the models necessary to study, analyze and design heat transfer systems\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796385409,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4421,
+   "completion_tokens": 222,
+   "total_tokens": 4643,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T11:56:54.250572+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q016_A__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:11:48.985609+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-0771e375-39a9-4eb5-b6a7-e582ae4d450d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R05\", \"R06\", \"R14\"],\n  \"answer\": \"R05 (5.61: Physical Chemistry) is the strongest match because its description explicitly lists all four requested topics: wave mechanics, molecular orbital theory, molecular spectroscopy, and photochemistry. The course is designed for chemists and emphasizes building intuitive pictures for these quantum-mechanical concepts.\",\n  \"cited_resource_ids\": [\"R05\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R05\",\n      \"quote\": \"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796224309,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2998,
+   "completion_tokens": 174,
+   "total_tokens": 3172,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:11:54.351937+00:00"
+}

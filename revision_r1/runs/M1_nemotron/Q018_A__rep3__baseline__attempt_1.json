@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_A__rep3__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:47:48.254177+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-217584f4-66d1-4d00-8f13-6d1eb45924ad",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R12\", \"R01\", \"R15\"], \"answer\": \"Course 2.051: Introduction to Heat Transfer directly addresses the user's goal by developing fundamental heat transfer laws, formulating models to study, analyze, and design heat transfer systems, and building problem-solving skills for real-world thermal applications. The description explicitly states it covers 'the principal concepts and methods of heat transfer' with objectives to 'develop the fundamental principles and laws of heat transfer' and 'formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles'.\", \"cited_resource_ids\": [\"R12\"], \"evidence_quotes\": [{\"resource_id\": \"R12\", \"quote\": \"This course is an introduction to the principal concepts and methods of heat transfer. The objectives ... are to develop the fundamental principles and laws of heat transfer ... formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles; and to develop the problem-solving skills essential to good engineering practice of heat transfer in real-world applications.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796222868,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2998,
+   "completion_tokens": 241,
+   "total_tokens": 3239,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:47:55.518959+00:00"
+}

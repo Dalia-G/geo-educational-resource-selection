@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_L__rep1__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:26:24.229924+00:00",
+ "response": {
+  "id": "chatcmpl-d7c09e07-0a0d-49f1-a234-8fbc2b6ad3d9",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R29\", \"R16\", \"R10\"], \"answer\": \"18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning is explicitly designed around matrix-based methods with broad scientific and technical applicability. Its description highlights linear algebra concepts as key for understanding and creating machine learning algorithms, and notes applications to probability, statistics, optimization, and deep learning across applied mathematics, computation, electrical engineering, and signal processing.\", \"cited_resource_ids\": [\"R29\"], \"evidence_quotes\": [{\"resource_id\": \"R29\", \"quote\": \"Linear algebra concepts are key for understanding and creating machine learning algorithms, especially as applied to deep learning and neural networks. This course reviews linear algebra with applications to probability and statistics and optimization–and above all a full explanation of deep learning.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401584,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7857,
+   "completion_tokens": 187,
+   "total_tokens": 8044,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:26:37.194950+00:00",
+ "elapsed_seconds": 12.964688539970666
+}

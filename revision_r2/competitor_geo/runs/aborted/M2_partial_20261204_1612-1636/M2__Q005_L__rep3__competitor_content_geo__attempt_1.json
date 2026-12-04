@@ -1,0 +1,10 @@
+{
+ "request_id": "M2__Q005_L__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "transient_error",
+ "started_utc": "2026-12-04T16:12:56.154654+00:00",
+ "http_status": 429,
+ "error_body": "{\"status\":429,\"title\":\"Too Many Requests\"}",
+ "finished_utc": "2026-12-04T16:12:56.520520+00:00",
+ "elapsed_seconds": 0.36568449903279543
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q014_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:57:04.701269+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-f7f70858-43fb-4b11-b78f-76acae2791a2",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R17\", \"R10\", \"R13\"],\n  \"answer\": \"R17 (7.29J: Cellular Neurobiology) directly introduces the cellular structure and function of the nervous system, emphasizing excitable cells and synaptic transmission. The course covers the structure and biophysical properties of excitable cells, synaptic transmission, neurochemistry, neurodevelopment, and information integration in neural systems.\",\n  \"cited_resource_ids\": [\"R17\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R17\",\n      \"quote\": \"This course serves as an introduction to the structure and function of the nervous system. Emphasis is placed on the cellular properties of neurons and other excitable cells.\"\n    },\n    {\n      \"resource_id\": \"R17\",\n      \"quote\": \"Topics covered include the structure and biophysical properties of excitable cells, synaptic transmission, neurochemistry, neurodevelopment, and the integration of information in simple systems and the visual system.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223424,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4504,
+   "completion_tokens": 235,
+   "total_tokens": 4739,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:57:08.654645+00:00"
+}

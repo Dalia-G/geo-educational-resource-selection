@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q006_T__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:33:25.284756+00:00",
+ "response": {
+  "id": "chatcmpl-18e88dc5-e871-4f65-a502-08f64a56078f",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R39\", \"R36\", \"R38\"], \"answer\": \"The course 2.007: Design and Manufacturing I explicitly centers on designing a robot for a challenge that changes each year. The description states that a major element is the design of a robot to participate in a challenge that changes from year to year, with the Spring 2009 theme being cleaning up the planet.\", \"cited_resource_ids\": [\"R39\"], \"evidence_quotes\": [{\"resource_id\": \"R39\", \"quote\": \"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402005,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7953,
+   "completion_tokens": 156,
+   "total_tokens": 8109,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:33:30.947200+00:00",
+ "elapsed_seconds": 5.662319785915315
+}

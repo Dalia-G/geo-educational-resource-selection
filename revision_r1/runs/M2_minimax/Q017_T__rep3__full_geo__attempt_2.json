@@ -1,0 +1,9 @@
+{
+ "request_id": "Q017_T__rep3__full_geo",
+ "attempt": 2,
+ "started_utc": "2026-12-03T09:49:04.689606+00:00",
+ "http_status": 429,
+ "status": "transient_error",
+ "body": "{\"status\":429,\"title\":\"Too Many Requests\"}",
+ "finished_utc": "2026-12-03T09:49:04.857235+00:00"
+}

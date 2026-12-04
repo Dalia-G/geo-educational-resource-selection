@@ -1,0 +1,37 @@
+{
+ "request_id": "Q001_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:55:43.014444+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-5fbef55b-c219-4890-89b4-e69f5bb840a6",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R02\", \"R11\", \"R10\"],\n  \"answer\": \"R02 is the course explicitly designed for beginners with little or no programming experience, teaching Python 3.5 and computational problem solving. Its description states it aims to provide an understanding of the role computation can play in solving problems and to help students feel confident writing small programs to accomplish useful goals.\",\n  \"cited_resource_ids\": [\"R02\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R02\",\n      \"quote\": \"intended for students with little or no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems\"\n    },\n    {\n      \"resource_id\": \"R02\",\n      \"quote\": \"help students, regardless of their major, feel justifiably confident of their ability to write small programs that allow them to accomplish useful goals\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223343,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2987,
+   "completion_tokens": 216,
+   "total_tokens": 3203,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:55:51.042562+00:00"
+}

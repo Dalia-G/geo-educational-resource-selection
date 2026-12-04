@@ -1,0 +1,28 @@
+{
+ "date_utc": "2026-12-02",
+ "rule": "M3 = smallest general-purpose instruct LLM in the NVIDIA catalog that is reachable with the study request (1 technical call, not counted).",
+ "attempts": [
+  {
+   "model": "openai/gpt-oss-20b",
+   "result": "HTTP 410: end of life 2026-11-18"
+  },
+  {
+   "model": "google/gemma-3-12b-it",
+   "result": "HTTP 404: not deployed for account"
+  },
+  {
+   "model": "google/gemma-3-4b-it",
+   "result": "HTTP 404: not deployed for account"
+  },
+  {
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "result": "HTTP 200 (30B total, 3B active)"
+  },
+  {
+   "model": "nvidia/nemotron-3.5-bolt-e4b",
+   "result": "HTTP 200 (effective 4B)"
+  }
+ ],
+ "selected": "nvidia/nemotron-3.5-bolt-e4b",
+ "note": "Technical-test outputs archived in runs/technical_test; not part of results."
+}

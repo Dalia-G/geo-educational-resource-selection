@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q007_T__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:29:22.650794+00:00",
+ "response": {
+  "id": "chatcmpl-a0334ef0-bda2-4caf-848b-afad8a3b4a8b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R15\", \"R06\", \"R19\"], \"answer\": \"R15 (6.006: Introduction to Algorithms) directly matches the query because its description explicitly states it is \\\"an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems\\\" and that it \\\"introduces basic performance measures and analysis techniques.\\\" R06 (6.046J: Design and Analysis of Algorithms) also covers algorithm design and analysis but is characterized as an intermediate course. R19 (6.1200J: Mathematics for Computer Science) provides discrete mathematics and proof techniques with elementary analysis of algorithms, which is relevant but less focused on modeling and performance analysis.\", \"cited_resource_ids\": [\"R15\"], \"evidence_quotes\": [{\"resource_id\": \"R15\", \"quote\": \"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\"}, {\"resource_id\": \"R15\", \"quote\": \"It emphasizes the relationship between algorithms and programming and introduces basic performance measures and analysis techniques for these problems.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401763,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 8006,
+   "completion_tokens": 273,
+   "total_tokens": 8279,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:29:35.565653+00:00",
+ "elapsed_seconds": 12.914770994335413
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:53:17.056291+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-a585b005-c016-4a8d-899a-56d6742cdb41",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R16\", \"R18\", \"R15\"], \"answer\": \"Resource R16 is the most relevant as it specifically covers matrix theory, systems of equations, vector spaces, determinants, and eigenvalues, which are all components of the query. \\n\\n\\\"This is a basic subject on matrix theory and linear algebra.\\\"\\n\\\"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\\\"\", \"cited_resource_ids\": [\"R16\"], \"evidence_quotes\": [{\"resource_id\": \"R16\", \"quote\": \"This is a basic subject on matrix theory and linear algebra.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223197,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4534,
+   "completion_tokens": 165,
+   "total_tokens": 4699,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:53:19.324977+00:00"
+}

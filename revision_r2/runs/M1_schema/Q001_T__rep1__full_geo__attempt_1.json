@@ -1,0 +1,37 @@
+{
+ "request_id": "Q001_T__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:23:20.550127+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-075ccecb-6835-4579-9e5f-38a3e5424f47",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R11\", \"R10\"], \"answer\": \"R02 is an MIT undergraduate course explicitly titled Introduction to Computer Science and Programming in Python, designed for students with little or no programming experience, and aims to teach computational problem solving using Python 3.5. It directly matches the query's request for a beginner Python programming and problem-solving course.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"intended for students with little or no programming experience\"}, {\"resource_id\": \"R02\", \"quote\": \"understanding of the role computation can play in solving problems\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401400,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4953,
+   "completion_tokens": 161,
+   "total_tokens": 5114,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:23:24.255580+00:00"
+}

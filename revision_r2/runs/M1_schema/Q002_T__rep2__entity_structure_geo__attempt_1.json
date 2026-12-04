@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep2__entity_structure_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:10:42.988176+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-c4003678-d5a0-4ded-b74b-bbe607af7498",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R01\", \"R07\"], \"answer\": \"R02 is MIT's undergraduate Linear Algebra course (18.06) whose description explicitly states it covers matrix theory, systems of equations, vector spaces, determinants, and eigenvalues — the exact topics requested.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400643,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3609,
+   "completion_tokens": 155,
+   "total_tokens": 3764,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:10:47.112306+00:00"
+}

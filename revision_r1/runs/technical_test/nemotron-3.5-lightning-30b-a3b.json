@@ -1,0 +1,33 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "http": 200,
+ "body": {
+  "id": "chatcmpl-f9f90a19-648c-495e-90a5-bcbd26479b4a",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R05\", \"R13\", \"R02\"], \"answer\": \"R05 (8.03SC Physics III: Vibrations and Waves) is the best match because it directly addresses how disturbed systems oscillate and how coupled vibrations produce waves. The resource description explicitly states that \\\"If a system is disturbed from a stable equilibrium, the resultant motion will be waves and vibrations\\\" and that \\\"waves arise from many interconnected, coupled objects vibrating together.\\\" It covers mechanical vibrations, sound waves, electromagnetic waves, and the mathematical framework for understanding wave phenomena from coupled oscillators.\", \"cited_resource_ids\": [\"R05\"], \"evidence_quotes\": [{\"resource_id\": \"R05\", \"quote\": \"If a system is disturbed from a stable equilibrium, the resultant motion will be waves and vibrations.\"}, {\"resource_id\": \"R05\", \"quote\": \"waves arise from many interconnected, coupled objects vibrating together.\"}]}, \"R13\", \"2.051: Introduction to Heat Transfer\"]",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221332,
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3735,
+   "completion_tokens": 232,
+   "total_tokens": 3967,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "request_id": "Q001_L__rep3__entity_structure_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:46:23.835281+00:00",
+ "status": "transient_error",
+ "error": "ProxyError: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))",
+ "finished_utc": "2026-12-02T14:46:23.914577+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q001_L__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:23:25.989352+00:00",
+ "response": {
+  "id": "chatcmpl-692a8a07-7d07-49bf-925c-37856c31e069",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R26\", \"R48\", \"R35\"], \"answer\": \"6.100L is explicitly aimed at students with little to no programming experience and uses Python 3 to teach writing simple, useful programs. It provides a full set of learning materials including lecture videos, notes, problem sets, and programming assignments with examples. The course description matches the query’s need for a beginner-friendly Python course that builds confidence in writing practical code.\", \"cited_resource_ids\": [\"R26\"], \"evidence_quotes\": [{\"resource_id\": \"R26\", \"quote\": \"This subject is aimed at students with little to no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems. It also aims to help students, regardless of their major, feel justifiably confident in their ability to write simple programs that allow them to accomplish useful goals. The class will use the Python 3 programming language.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401406,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7981,
+   "completion_tokens": 215,
+   "total_tokens": 8196,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:23:29.859978+00:00",
+ "elapsed_seconds": 3.8703054883517325
+}

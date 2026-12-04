@@ -1,0 +1,16 @@
+{
+ "schedule": {
+  "request_id": "M2__Q012_L__rep3__competitor_full_geo",
+  "model_label": "M2",
+  "block_id": "Q012_L__rep3",
+  "query_id": "Q012_L",
+  "repetition": "3",
+  "condition": "competitor_full_geo",
+  "target_doc_id": "DOC_012",
+  "competitor_doc_id": "DOC_032",
+  "order_in_block": "2",
+  "sequence": "18"
+ },
+ "status": "transport_exhausted",
+ "attempts": 4
+}

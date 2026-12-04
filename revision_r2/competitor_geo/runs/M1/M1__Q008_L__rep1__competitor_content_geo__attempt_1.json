@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q008_L__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:22:41.535276+00:00",
+ "response": {
+  "id": "chatcmpl-696b8aef-265c-4caa-a2fc-beb0bbda6122",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R27\", \"R11\", \"R43\"], \"answer\": \"R27 (6.830: Database Systems) is the most relevant course because its description explicitly covers the foundations of database systems, including the relational algebra and data model, schema normalization, query optimization, and transactions — directly addressing how databases organize data and optimize queries.\", \"cited_resource_ids\": [\"R27\"], \"evidence_quotes\": [{\"resource_id\": \"R27\", \"quote\": \"focusing on basics such as the relational algebra and data model, schema normalization, query optimization, and transactions\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401361,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7994,
+   "completion_tokens": 144,
+   "total_tokens": 8138,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:22:45.926041+00:00",
+ "elapsed_seconds": 4.390392778906971
+}

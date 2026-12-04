@@ -1,0 +1,9 @@
+{
+ "request_id": "Q003_L__rep3__faq_geo",
+ "attempt": 2,
+ "started_utc": "2026-12-03T10:39:04.279090+00:00",
+ "http_status": 429,
+ "status": "transient_error",
+ "body": "{\"status\":429,\"title\":\"Too Many Requests\"}",
+ "finished_utc": "2026-12-03T10:39:04.377893+00:00"
+}

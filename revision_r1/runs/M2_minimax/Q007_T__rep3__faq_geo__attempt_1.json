@@ -1,0 +1,34 @@
+{
+ "request_id": "Q007_T__rep3__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T11:10:18.013625+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-7c555f18-c09e-4e57-a589-0cfc40648193",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R08\", \"R15\", \"R14\"], \"answer\": \"R08, 6.006: Introduction to Algorithms, is the direct match. It covers mathematical modeling of computational problems, common algorithms, algorithmic paradigms, data structures, and basic performance measures and analysis techniques, exactly matching the query. R15 is a weaker second because it introduces computation, problem solving, and programming, with algorithms and data structures among its topics. R14 is a weaker third because it covers algorithms and data structures alongside database systems topics such as query optimization.\", \"cited_resource_ids\": [\"R08\"], \"evidence_quotes\": [{\"resource_id\": \"R08\", \"quote\": \"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\"}, {\"resource_id\": \"R08\", \"quote\": \"It emphasizes the relationship between algorithms and programming and introduces basic performance measures and analysis techniques for these problems.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796382666,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3650,
+   "completion_tokens": 216,
+   "total_tokens": 3866,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T11:11:12.810431+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_L__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:17:30.086776+00:00",
+ "response": {
+  "id": "chatcmpl-dd4aa19a-fc50-4f68-abb6-4f92b7e6029d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R11\", \"R45\", \"R24\"], \"answer\": \"18.065 (R11) directly teaches matrix-based methods applied across data analysis, signal processing, and machine learning, emphasizing cross-disciplinary utility. The course description states that linear algebra concepts are key for understanding and creating machine learning algorithms and that the course reviews linear algebra with applications to probability, statistics, and optimization, making it the strongest match for matrix methods useful across scientific and technical disciplines.\", \"cited_resource_ids\": [\"R11\"], \"evidence_quotes\": [{\"resource_id\": \"R11\", \"quote\": \"Linear algebra concepts are key for understanding and creating machine learning algorithms, especially as applied to deep learning and neural networks.\"}, {\"resource_id\": \"R11\", \"quote\": \"This course reviews linear algebra with applications to probability and statistics and optimization–and above all a full explanation of deep learning.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401050,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7975,
+   "completion_tokens": 210,
+   "total_tokens": 8185,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:17:36.307602+00:00",
+ "elapsed_seconds": 6.220500861760229
+}

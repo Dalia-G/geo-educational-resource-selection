@@ -1,0 +1,5 @@
+{
+ "model": "google/gemma-3-12b-it",
+ "http": 404,
+ "body": "{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function 'ee47df99-c92b-4dc9-b3a7-f3fb0f087b73': Not found for account 'oTvdGtw5A6uiFFqO41i3z87xvaNTktahb9YNWFvqc48'\"}"
+}

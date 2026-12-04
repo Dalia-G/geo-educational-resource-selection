@@ -1,0 +1,12 @@
+{
+ "schedule": {
+  "sequence": "20",
+  "request_id": "Q004_A__rep2__full_geo",
+  "block_id": "Q004_A__rep2",
+  "query_id": "Q004_A",
+  "repetition": "2",
+  "condition": "full_geo"
+ },
+ "status": "transport_exhausted",
+ "attempts": 4
+}

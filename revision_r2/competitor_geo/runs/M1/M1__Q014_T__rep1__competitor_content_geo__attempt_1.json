@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q014_T__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:18:14.095535+00:00",
+ "response": {
+  "id": "chatcmpl-f540bc07-9cba-4237-80dd-b74b48cb0b88",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R14\", \"R10\", \"R25\"], \"answer\": \"7.29J Cellular Neurobiology is specifically designed as an introduction to the structure and function of the nervous system with emphasis on cellular properties of neurons and other excitable cells. The course explicitly covers structure and biophysical properties of excitable cells and synaptic transmission, matching the query's central topics. It is jointly offered by Biology and Brain and Cognitive Sciences departments, indicating a focused neuroscience curriculum at the cellular level.\", \"cited_resource_ids\": [\"R14\"], \"evidence_quotes\": [{\"resource_id\": \"R14\", \"quote\": \"This course serves as an introduction to the structure and function of the nervous system. Emphasis is placed on the cellular properties of neurons and other excitable cells.\"}, {\"resource_id\": \"R14\", \"quote\": \"Topics covered include the structure and biophysical properties of excitable cells, synaptic transmission, neurochemistry, neurodevelopment, and the integration of information in simple systems and the visual system.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401094,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7948,
+   "completion_tokens": 236,
+   "total_tokens": 8184,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:18:20.275797+00:00",
+ "elapsed_seconds": 6.180174032226205
+}

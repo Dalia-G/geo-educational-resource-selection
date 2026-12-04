@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q001_T__rep1__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:30:44.192642+00:00",
+ "response": {
+  "id": "chatcmpl-7cafb8cd-25f2-493c-a3d6-a66f99542c48",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R42\", \"R11\"], \"answer\": \"R01 is the primary introductory course explicitly designed for students with little or no programming experience, using Python to teach computational problem solving. Its description matches the query directly.\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \"intended for students with little or no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems\"}, {\"resource_id\": \"R01\", \"quote\": \"help students, regardless of their major, feel justifiably confident of their ability to write small programs\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401844,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7834,
+   "completion_tokens": 162,
+   "total_tokens": 7996,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:30:52.102234+00:00",
+ "elapsed_seconds": 7.9092732281424105
+}

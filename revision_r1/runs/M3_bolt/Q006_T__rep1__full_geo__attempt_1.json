@@ -1,0 +1,37 @@
+{
+ "request_id": "Q006_T__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:16:04.859742+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-732f240e-7a4e-454d-b4dd-f61f6d65a209",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R06\", \"R01\", \"R04\"], \"answer\": \"Course 2.007, Design and Manufacturing I, directly addresses the query by involving the design of a robot for a changing challenge. The course description specifies: \\\"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\\\" This topic is covered under Robotics and Control Systems. R01 and R04 are included as they cover fundamental computational and design elements relevant to robotics, such as programming and software design engineering, though they do not specifically mention competitive robot design.\", \"cited_resource_ids\": [\"R06\"], \"evidence_quotes\": [{\"resource_id\": \"R06\", \"quote\": \"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}, {\"resource_id\": \"R06\", \"quote\": \"Covered topics: - Robotics and Control Systems - Mechanical Design\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796224564,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4979,
+   "completion_tokens": 222,
+   "total_tokens": 5201,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:16:07.831861+00:00"
+}

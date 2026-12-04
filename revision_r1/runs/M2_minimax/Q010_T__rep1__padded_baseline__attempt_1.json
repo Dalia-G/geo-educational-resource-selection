@@ -1,0 +1,34 @@
+{
+ "request_id": "Q010_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T12:50:35.080011+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-81dc27cc-eff3-4fcd-8bbe-bd9243edb274",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R10\", \"R07\", \"R15\"], \"answer\": \"R10, 18.200: Principles of Discrete Applied Mathematics, is the exact match. Its description lists all six named subjects: counting, generating functions, linear optimization, basic number theory, information theory, and coding theory. The course is an undergraduate mathematics course and also includes probability and algebraic structures. R07 is a weaker second because it covers basic combinatorics and probability, while R15 is a weaker third because it provides linear-algebra background relevant to optimization.\", \"cited_resource_ids\": [\"R10\"], \"evidence_quotes\": [{\"resource_id\": \"R10\", \"quote\": \"This course will teach illustrative topics in discrete applied mathematics, including counting, generating functions, probability, linear optimization, algebraic structures, basic number theory, information theory, and coding theory.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796388679,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4423,
+   "completion_tokens": 189,
+   "total_tokens": 4612,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T12:51:22.704856+00:00"
+}

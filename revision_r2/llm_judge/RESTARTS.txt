@@ -1,0 +1,1 @@
+Fri Dec  4 17:29:56 UTC 2026 restart with 4 shards after proxy errors under 12 concurrent sessions

@@ -1,0 +1,34 @@
+{
+ "request_id": "M2__Q015_L__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:12:56.030654+00:00",
+ "response": {
+  "id": "chatcmpl-e5bf483b-b6ef-463e-bb4e-f8fe1253b782",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R46\", \"R38\", \"R44\"], \"answer\": \"R46, 5.12: Organic Chemistry I, is the strongest match because it explicitly focuses on the basic principles governing the structure and reactivity of organic molecules, and covers reaction types and functional groups including substitution, elimination, carbonyl chemistry, and aromatic compounds. R38 is a strong supporting alternative because it covers organic molecules within a broader foundation of atomic and molecular electronic structure, thermodynamics, and chemical kinetics. R44 is another supporting option with the same core principles plus applications to organic chemistry. If you want a comprehensive grounding in how structure determines chemical behavior, R38 is the most broadly useful choice, but R46 most directly matches your stated goal.\", \"cited_resource_ids\": [\"R46\"], \"evidence_quotes\": [{\"resource_id\": \"R46\", \"quote\": \"5.12 is an introduction to organic chemistry, focusing primarily on the basic principles to understand the structure and reactivity of organic molecules.\"}, {\"resource_id\": \"R46\", \"quote\": \"Emphasis is on substitution and elimination reactions and chemistry of the carbonyl group. The course also provides an introduction to the chemistry of aromatic compounds.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400867,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7505,
+   "completion_tokens": 254,
+   "total_tokens": 7759,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:14:35.996937+00:00",
+ "elapsed_seconds": 99.96613803924993
+}

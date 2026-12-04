@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q012_L__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:17:57.678093+00:00",
+ "response": {
+  "id": "chatcmpl-6fbdaaef-de2e-4059-b3b9-a93fef7d017d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R19\", \"R13\", \"R27\"], \"answer\": \"Course 8.02 (R19) is explicitly designed to strengthen intuition about electricity and magnetism using the TEAL (Technology Enabled Active Learning) format, which employs small-group interaction and current technology in an introductory, interactive setting. R13 (8.022) offers a more advanced, calculus-based treatment with laboratory experiments, and R27 (8.07) is a follow-up survey of electromagnetic phenomena, making them secondary choices.\", \"cited_resource_ids\": [\"R19\"], \"evidence_quotes\": [{\"resource_id\": \"R19\", \"quote\": \"The TEAL/Studio Project is an approach to physics education designed to help students develop stronger intuition about and conceptual models of physical phenomena.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401078,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7960,
+   "completion_tokens": 190,
+   "total_tokens": 8150,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:18:04.451475+00:00",
+ "elapsed_seconds": 6.773325136862695
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_T__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:08:33.423668+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-c83db043-efb8-446a-b6ff-5b5d4923a815",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R05\", \"R09\", \"R02\"], \"answer\": \"Course 2.051, Introduction to Heat Transfer, directly addresses the query's requirements. It is an introduction to heat transfer, and its objectives include exploring implications for system behavior, formulating models for analysis and design of heat transfer systems. \\n\\n\\\"to explore the implications of these principles for system behavior\\\"\\n\\\"to formulate the models necessary to study, analyze and design heat transfer systems\\\"\", \"cited_resource_ids\": [\"R05\"], \"evidence_quotes\": [{\"resource_id\": \"R05\", \"quote\": \"to explore the implications of these principles for system behavior\"}, {\"resource_id\": \"R05\", \"quote\": \"to formulate the models necessary to study, analyze and design heat transfer systems\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796224113,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4986,
+   "completion_tokens": 189,
+   "total_tokens": 5175,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:08:36.094486+00:00"
+}

@@ -1,0 +1,160 @@
+{
+ "summary": {
+  "baseline": {
+   "n": 162,
+   "transport_exhausted": 0,
+   "success": 162,
+   "usable": 162,
+   "malformed_json": 0,
+   "target_first_among_usable": 162,
+   "quote_fail": 19
+  },
+  "entity_structure_geo": {
+   "n": 162,
+   "transport_exhausted": 0,
+   "success": 162,
+   "usable": 162,
+   "malformed_json": 0,
+   "target_first_among_usable": 162,
+   "quote_fail": 22
+  },
+  "faq_geo": {
+   "n": 162,
+   "transport_exhausted": 0,
+   "success": 162,
+   "usable": 162,
+   "malformed_json": 0,
+   "target_first_among_usable": 162,
+   "quote_fail": 18
+  },
+  "full_geo": {
+   "n": 162,
+   "transport_exhausted": 0,
+   "success": 162,
+   "usable": 162,
+   "malformed_json": 0,
+   "target_first_among_usable": 162,
+   "quote_fail": 26
+  }
+ },
+ "n_results": 648,
+ "geo_vs_baseline": {
+  "entity_structure_geo": {
+   "diff_pp": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "ci90": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "nonzero_blocks": 0,
+   "equivalent_10pp": true,
+   "holm_p": 1
+  },
+  "faq_geo": {
+   "diff_pp": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "ci90": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "nonzero_blocks": 0,
+   "equivalent_10pp": true,
+   "holm_p": 1
+  },
+  "full_geo": {
+   "diff_pp": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "ci90": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "nonzero_blocks": 0,
+   "equivalent_10pp": true,
+   "holm_p": 1
+  }
+ },
+ "schema_vs_prompt_only_same_blocks": {
+  "baseline": {
+   "diff_pp": 9.25925925925926,
+   "ci95": [
+    5.555555555555555,
+    13.580246913580247
+   ],
+   "ci90": [
+    6.17283950617284,
+    12.34567901234568
+   ],
+   "p": 0.00048828125,
+   "nonzero_blocks": 12,
+   "equivalent_10pp": false
+  },
+  "entity_structure_geo": {
+   "diff_pp": 12.962962962962962,
+   "ci95": [
+    7.4074074074074066,
+    19.753086419753085
+   ],
+   "ci90": [
+    8.024691358024691,
+    18.51851851851852
+   ],
+   "p": 0.00048828125,
+   "nonzero_blocks": 12,
+   "equivalent_10pp": false
+  },
+  "faq_geo": {
+   "diff_pp": 6.17283950617284,
+   "ci95": [
+    1.8518518518518516,
+    11.11111111111111
+   ],
+   "ci90": [
+    2.4691358024691357,
+    10.493827160493826
+   ],
+   "p": 0.03125,
+   "nonzero_blocks": 6,
+   "equivalent_10pp": false
+  },
+  "full_geo": {
+   "diff_pp": 9.876543209876543,
+   "ci95": [
+    6.17283950617284,
+    14.19753086419753
+   ],
+   "ci90": [
+    6.790123456790123,
+    13.580246913580247
+   ],
+   "p": 0.00048828125,
+   "nonzero_blocks": 12,
+   "equivalent_10pp": false
+  }
+ },
+ "finish_reasons": {
+  "stop": 648
+ },
+ "returned_models": [
+  "nvidia/nemotron-3-ultra-550b-a55b"
+ ],
+ "completion_tokens_median": 183.0,
+ "window_utc": [
+  "2026-12-04T16:10:07.229359+00:00",
+  "2026-12-04T16:33:57.892157+00:00"
+ ],
+ "attempts": {
+  "attempt_1.json": 648
+ }
+}

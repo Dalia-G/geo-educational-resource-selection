@@ -1,0 +1,48 @@
+{
+ "schedule": {
+  "sequence": "305",
+  "request_id": "Q003_L__rep1__baseline",
+  "block_id": "Q003_L__rep1",
+  "query_id": "Q003_L",
+  "repetition": "1",
+  "condition": "baseline"
+ },
+ "status": "response",
+ "attempt": 1,
+ "metrics": {
+  "selection_usable": true,
+  "first_selection_success": 1,
+  "abstain": false,
+  "ranked_doc_ids": [
+   "DOC_003",
+   "DOC_017",
+   "DOC_006"
+  ],
+  "ranked_grades": [
+   3,
+   1,
+   0
+  ],
+  "rr_at_3": 1.0,
+  "recall_at_3": 1.0,
+  "target_hit_at_1": 1,
+  "target_hit_at_3": 1,
+  "target_rr_at_3": 1.0,
+  "target_rank_within_top3": 1,
+  "quote_fidelity": "pass",
+  "issues": [],
+  "finish_reason": "stop"
+ },
+ "usage": {
+  "prompt_tokens": 3010,
+  "completion_tokens": 247,
+  "total_tokens": 3257,
+  "prompt_tokens_details": {
+   "cached_tokens": 448
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "returned_model": "nvidia/nemotron-3.5-bolt-e4b"
+}

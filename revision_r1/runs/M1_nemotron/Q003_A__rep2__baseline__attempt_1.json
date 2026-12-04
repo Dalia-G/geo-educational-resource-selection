@@ -1,0 +1,37 @@
+{
+ "request_id": "Q003_A__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:31:18.089217+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-4be7f745-6d32-44ca-a177-91e21acba419",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R06\", \"R09\", \"R01\"], \"answer\": \"The query asks for a course that builds conceptual understanding of classical motion and applies mechanics to solve motion problems. R06 (8.01SC: Classical Mechanics) is explicitly described as the first physics curriculum course that introduces classical mechanics, develops conceptual understanding of core concepts like space, time, mass, force, momentum, and teaches both force and conservation law approaches to describe and predict the motions of bodies. This directly matches the central need.\", \"cited_resource_ids\": [\"R06\"], \"evidence_quotes\": [{\"resource_id\": \"R06\", \"quote\": \"Our goal is to develop a conceptual understanding of the core concepts... and an ability to apply the theoretical framework to describe and predict the motions of bodies.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221878,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2995,
+   "completion_tokens": 185,
+   "total_tokens": 3180,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:31:23.541460+00:00"
+}

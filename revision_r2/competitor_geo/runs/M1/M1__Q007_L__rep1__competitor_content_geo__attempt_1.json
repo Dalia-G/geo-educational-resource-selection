@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q007_L__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:29:48.711620+00:00",
+ "response": {
+  "id": "chatcmpl-6a898ee1-8ceb-40ba-9c48-8cf0099630c4",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R17\", \"R37\", \"R11\"], \"answer\": \"R17 (6.046J: Design and Analysis of Algorithms) is the best fit because it is an intermediate-level course explicitly focused on techniques for the design and analysis of efficient algorithms, covering paradigms such as divide-and-conquer, dynamic programming, greedy algorithms, and complexity analysis—directly addressing how to choose and analyze algorithms for computational problems.\", \"cited_resource_ids\": [\"R17\"], \"evidence_quotes\": [{\"resource_id\": \"R17\", \"quote\": \"This is an intermediate algorithms course with an emphasis on teaching techniques for the design and analysis of efficient algorithms, emphasizing methods of application.\"}, {\"resource_id\": \"R17\", \"quote\": \"Topics include divide-and-conquer, randomization, dynamic programming, greedy algorithms, incremental improvement, complexity, and cryptography.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401789,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 8011,
+   "completion_tokens": 205,
+   "total_tokens": 8216,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:29:55.398312+00:00",
+ "elapsed_seconds": 6.686352260410786
+}

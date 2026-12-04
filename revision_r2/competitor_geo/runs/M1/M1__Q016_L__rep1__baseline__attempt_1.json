@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q016_L__rep1__baseline",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:25:49.255014+00:00",
+ "response": {
+  "id": "chatcmpl-f1de93af-20c9-4a33-9e23-84ab52d8ede6",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R29\", \"R45\", \"R07\"], \"answer\": \"5.61 (R29) is explicitly an introduction to quantum mechanics for chemists and covers molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry — exactly the quantum ideas needed to understand molecular structure and spectroscopic behavior.\", \"cited_resource_ids\": [\"R29\"], \"evidence_quotes\": [{\"resource_id\": \"R29\", \"quote\": \"This course is an introduction to quantum mechanics for use by chemists. Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401549,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7735,
+   "completion_tokens": 164,
+   "total_tokens": 7899,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:25:51.795178+00:00",
+ "elapsed_seconds": 2.5400879341177642
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q011_T__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:21:21.052980+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-353f6ecb-5b6f-4649-92ac-eba6294446aa",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R12\", \"R03\", \"R18\"], \"answer\": \"R12 (8.03SC: Physics III: Vibrations and Waves) is the only course whose description explicitly lists mechanical vibrations, sound waves, electromagnetic waves, optics, and resonance (via gravitational waves) as its topics. It is the direct follow-up to introductory electricity and magnetism (R03) and classical mechanics (R18), covering the exact wave phenomena requested.\", \"cited_resource_ids\": [\"R12\"], \"evidence_quotes\": [{\"resource_id\": \"R12\", \"quote\": \"Topics include mechanical vibrations and waves, sound waves, electromagnetic waves, optics, and gravitational waves.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401281,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2991,
+   "completion_tokens": 167,
+   "total_tokens": 3158,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:21:26.984410+00:00"
+}

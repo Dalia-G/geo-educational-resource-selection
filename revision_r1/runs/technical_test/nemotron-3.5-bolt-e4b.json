@@ -1,0 +1,33 @@
+{
+ "model": "nvidia/nemotron-3.5-bolt-e4b",
+ "http": 200,
+ "body": {
+  "id": "chatcmpl-d5b10b49-a7ce-47f2-b59a-9b5039acd17d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R05\", \"R13\", \"R08\"], \"answer\": \"Resource R05 directly addresses the concepts of vibrations and waves, explaining that if a system is disturbed from a stable equilibrium, the motion will be waves and vibrations. It also covers how waves arise from interconnected, coupled objects vibrating together, matching both aspects of the query. \\n\\n\\\"If a system is disturbed from a stable equilibrium, the resultant motion will be waves and vibrations.\\\"\\n\\\"It explains that waves arise from many interconnected, coupled objects vibrating together.\\\"\", \"cited_resource_ids\": [\"R05\"], \"evidence_quotes\": [{\"resource_id\": \"R05\", \"quote\": \"If a system is disturbed from a stable equilibrium, the resultant motion will be waves and vibrations.\"}, {\"resource_id\": \"R05\", \"quote\": \"It explains that waves arise from many interconnected, coupled objects vibrating together.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221338,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3833,
+   "completion_tokens": 209,
+   "total_tokens": 4042,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ }
+}

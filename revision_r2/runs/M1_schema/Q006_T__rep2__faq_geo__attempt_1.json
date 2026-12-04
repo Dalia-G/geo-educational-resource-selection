@@ -1,0 +1,37 @@
+{
+ "request_id": "Q006_T__rep2__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:30:50.281129+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-f0b43a63-1292-463e-a1fa-5a6b474cacd5",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R06\", \"R01\", \"R02\"], \"answer\": \"The course 2.007: Design and Manufacturing I explicitly centers on engineering design and includes a major element where students design a robot to participate in a challenge that changes from year to year, matching the query's focus on a changing competitive challenge.\", \"cited_resource_ids\": [\"R06\"], \"evidence_quotes\": [{\"resource_id\": \"R06\", \"quote\": \"A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401850,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3727,
+   "completion_tokens": 140,
+   "total_tokens": 3867,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:30:54.529613+00:00"
+}

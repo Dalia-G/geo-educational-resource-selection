@@ -1,0 +1,37 @@
+{
+ "request_id": "Q001_T__rep1__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:23:17.809405+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-fae30ca3-c859-4da6-a0dd-54b5060f8286",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R11\", \"R10\"], \"answer\": \"6.0001 Introduction to Computer Science and Programming in Python is explicitly designed for students with little or no programming experience and uses Python 3.5 to teach computational problem solving. The course aims to help students feel confident writing small programs to accomplish useful goals, making it the best match for a beginner-focused Python programming and computational problem-solving course.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"intended for students with little or no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems\"}, {\"resource_id\": \"R02\", \"quote\": \"The class uses the Python 3.5 programming language.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401397,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3727,
+   "completion_tokens": 191,
+   "total_tokens": 3918,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:23:37.138367+00:00"
+}

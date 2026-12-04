@@ -1,0 +1,15 @@
+{
+ "model": "minimaxai/minimax-m3.1-flash",
+ "schedule": "shard2_M2_1.csv",
+ "schedule_sha256": "f48600a13cb31983a91450d1bb23d3c74e526c1c02751041e144f670e9b7c4a9",
+ "params": {
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "runner_sha256": "489786270646ff85ac66affa2e1e6e8dfe2eabdd1665263ca49674c587d98e1e",
+ "started_utc": "2026-12-03T09:46:05.891919+00:00",
+ "runner_versions": [
+  "489786270646ff85ac66affa2e1e6e8dfe2eabdd1665263ca49674c587d98e1e"
+ ]
+}

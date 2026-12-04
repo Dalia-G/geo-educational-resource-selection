@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:54:00.215227+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-e437e2d4-a9e2-4436-a78e-0d280dec2b8e",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R05\", \"R02\", \"R10\"],\n  \"answer\": \"R05 is the only resource that explicitly covers heat-transfer principles, system behavior, analytical models, and thermal-system design. Its description states the course objectives are to develop fundamental principles and laws of heat transfer, explore implications for system behavior, formulate models to study, analyze, and design heat transfer systems, and develop problem-solving skills for real-world applications.\",\n  \"cited_resource_ids\": [\"R05\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R05\",\n      \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"\n    },\n    {\n      \"resource_id\": \"R05\",\n      \"quote\": \"formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223240,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4502,
+   "completion_tokens": 212,
+   "total_tokens": 4714,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:54:17.573804+00:00"
+}

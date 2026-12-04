@@ -1,0 +1,9 @@
+{
+ "request_id": "Q012_T__rep2__padded_baseline",
+ "attempt": 2,
+ "started_utc": "2026-12-02T14:42:50.835348+00:00",
+ "http_status": 429,
+ "status": "transient_error",
+ "body": "{\"status\":429,\"title\":\"Too Many Requests\"}",
+ "finished_utc": "2026-12-02T14:42:51.152991+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q007_L__rep1__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:24:47.159765+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-4cb79f8d-f7c5-489a-925e-0c4c6b30bdef",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R05\", \"R17\"], \"answer\": \"R01 is the primary MIT course devoted to mathematical modeling of computational problems, algorithmic paradigms, data structures, and performance analysis — exactly the skills you want for choosing and analyzing algorithms and data structures. R05 and R17 include algorithms and data structures as topics but are broader (introductory programming) or more specialized (database systems).\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\"}, {\"resource_id\": \"R01\", \"quote\": \"It emphasizes the relationship between algorithms and programming and introduces basic performance measures and analysis techniques for these problems.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401487,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3736,
+   "completion_tokens": 204,
+   "total_tokens": 3940,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:24:51.015133+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_A__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:22:36.534836+00:00",
+ "response": {
+  "id": "chatcmpl-4c004a1a-3fee-49f0-bc3f-052cea5b4db7",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R44\", \"R11\"], \"answer\": \"R01 (18.06 Linear Algebra) is the canonical introductory course that explicitly lists systems of equations, eigenvalues, and positive definite matrices among its core topics. The description states emphasis is given to these areas, making it the most direct fit for the query.\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401356,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7958,
+   "completion_tokens": 155,
+   "total_tokens": 8113,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:22:39.745797+00:00",
+ "elapsed_seconds": 3.2106189811602235
+}

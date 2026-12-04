@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_T__rep3__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:25:11.457147+00:00",
+ "response": {
+  "id": "chatcmpl-1189236e-2bc7-445e-984d-7cdbf20e535c",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R41\", \"R06\", \"R46\"], \"answer\": \"R41 (18.06: Linear Algebra) is the canonical undergraduate linear algebra course that directly covers all requested topics. Its description explicitly lists matrix theory, systems of equations, vector spaces, determinants, and eigenvalues as emphasis areas, matching the query exactly.\", \"cited_resource_ids\": [\"R41\"], \"evidence_quotes\": [{\"resource_id\": \"R41\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401511,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7829,
+   "completion_tokens": 166,
+   "total_tokens": 7995,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:25:18.511514+00:00",
+ "elapsed_seconds": 7.054016027133912
+}

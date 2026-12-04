@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep3__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:34:06.373782+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-bc3e42f1-1b3c-4b69-b5f0-08b70872be44",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R11\", \"R02\", \"R05\"],\n  \"answer\": \"R11 (18.06: Linear Algebra) is the clearest match. Its description explicitly lists matrix theory, systems of equations, vector spaces, determinants, and eigenvalues as emphasized topics, which exactly matches the query.\",\n  \"cited_resource_ids\": [\"R11\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R11\",\n      \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796222046,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2991,
+   "completion_tokens": 160,
+   "total_tokens": 3151,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:34:11.512038+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep2__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:10:53.126704+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-d8689977-57f6-48f1-8db7-54f07bc823d6",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R07\", \"R10\"], \"answer\": \"Course R02 (18.06 Linear Algebra) explicitly lists matrix theory, systems of equations, vector spaces, determinants, and eigenvalues in its description, making it the strongest match. R07 covers linear programming and algebraic structures, and R10 covers linear regression, both of which may involve linear algebra concepts but do not list the specific topics requested.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400653,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4957,
+   "completion_tokens": 174,
+   "total_tokens": 5131,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:10:57.535122+00:00"
+}

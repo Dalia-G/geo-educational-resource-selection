@@ -1,0 +1,37 @@
+{
+ "request_id": "Q013_L__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:28:36.184576+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-5a10da36-1c34-4af6-aadf-cfb85cbab8fb",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R06\", \"R13\", \"R01\"], \"answer\": \"R06 (7.03 Genetics) directly covers the core topics you want: principles of genetics applied to molecules, cells, and multicellular organisms including humans; structure and function of genes, chromosomes, genomes; biological variation from recombination, mutation, selection; population genetics; genetic methods to analyze protein function; gene regulation; and inherited disease.\", \"cited_resource_ids\": [\"R06\"], \"evidence_quotes\": [{\"resource_id\": \"R06\", \"quote\": \"This course discusses the principles of genetics with application to the study of biological function at the level of molecules, cells, and multicellular organisms, including humans.\"}, {\"resource_id\": \"R06\", \"quote\": \"The topics include structure and function of genes, chromosomes and genomes, biological variation resulting from recombination, mutation, and selection, population genetics, use of genetic methods to analyze protein function, gene regulation, and inherited disease.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401716,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4967,
+   "completion_tokens": 224,
+   "total_tokens": 5191,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:28:41.139682+00:00"
+}

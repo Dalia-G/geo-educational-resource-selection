@@ -1,0 +1,48 @@
+{
+ "schedule": {
+  "sequence": "711",
+  "request_id": "Q005_T__rep3__entity_structure_geo",
+  "block_id": "Q005_T__rep3",
+  "query_id": "Q005_T",
+  "repetition": "3",
+  "condition": "entity_structure_geo"
+ },
+ "status": "response",
+ "attempt": 1,
+ "metrics": {
+  "selection_usable": true,
+  "first_selection_success": 1,
+  "abstain": false,
+  "ranked_doc_ids": [
+   "DOC_005",
+   "DOC_016",
+   "DOC_015"
+  ],
+  "ranked_grades": [
+   3,
+   1,
+   1
+  ],
+  "rr_at_3": 1.0,
+  "recall_at_3": 1.0,
+  "target_hit_at_1": 1,
+  "target_hit_at_3": 1,
+  "target_rr_at_3": 1.0,
+  "target_rank_within_top3": 1,
+  "quote_fidelity": "pass",
+  "issues": [],
+  "finish_reason": "stop"
+ },
+ "usage": {
+  "prompt_tokens": 3415,
+  "completion_tokens": 1501,
+  "total_tokens": 4916,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1358
+  }
+ },
+ "returned_model": "stepfun-ai/step-5-preview"
+}

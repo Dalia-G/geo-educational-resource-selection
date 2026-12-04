@@ -1,0 +1,8 @@
+{
+ "request_id": "M2__Q005_L__rep3__competitor_full_geo",
+ "attempt": 4,
+ "status": "transient_error",
+ "started_utc": "2026-12-04T16:19:42.159534+00:00",
+ "error_type": "interrupted_by_session_budget",
+ "finished_utc": "2026-12-04T16:21:40.213048+00:00"
+}

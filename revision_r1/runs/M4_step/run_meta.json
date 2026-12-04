@@ -1,0 +1,15 @@
+{
+ "model": "stepfun-ai/step-5-preview",
+ "schedule": "shard2_M4_0.csv",
+ "schedule_sha256": "c704ae6c007974fb8a5abcaefe47480d68d1562e8ae749d92209517eccc89085",
+ "params": {
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "runner_sha256": "489786270646ff85ac66affa2e1e6e8dfe2eabdd1665263ca49674c587d98e1e",
+ "started_utc": "2026-12-04T10:42:28.734439+00:00",
+ "runner_versions": [
+  "489786270646ff85ac66affa2e1e6e8dfe2eabdd1665263ca49674c587d98e1e"
+ ]
+}

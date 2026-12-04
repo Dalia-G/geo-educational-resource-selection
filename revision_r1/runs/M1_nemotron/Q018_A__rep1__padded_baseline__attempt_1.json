@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_A__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:25:48.419519+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-018f6b00-d6bb-458b-9edb-19e6aff4921d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R15\", \"R03\", \"R06\"],\n  \"answer\": \"Course 2.051 (Introduction to Heat Transfer) directly matches the query. It develops the fundamental principles and laws of heat transfer, formulates models to study, analyze, and design heat transfer systems, and builds problem‑solving skills for real‑world applications.\",\n  \"cited_resource_ids\": [\"R15\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R15\",\n      \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"\n    },\n    {\n      \"resource_id\": \"R15\",\n      \"quote\": \"formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221548,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4508,
+   "completion_tokens": 197,
+   "total_tokens": 4705,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:25:57.146492+00:00"
+}

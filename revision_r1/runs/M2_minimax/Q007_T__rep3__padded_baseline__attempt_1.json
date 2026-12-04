@@ -1,0 +1,34 @@
+{
+ "request_id": "Q007_T__rep3__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T11:12:38.636852+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-20cd03cb-e915-40bd-9840-d3ee4ff5d9f0",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R08\", \"R15\", \"R14\"], \"answer\": \"R08, 6.006: Introduction to Algorithms, is the direct match. It covers mathematical modeling of computational problems, common algorithms, algorithmic paradigms, data structures, and basic performance measures and analysis techniques. R15 is a weaker alternative covering algorithms, data structures, and programming with Python, while R14 offers a more advanced focus on database systems, including data models, query optimization, and transactions.\", \"cited_resource_ids\": [\"R08\"], \"evidence_quotes\": [{\"resource_id\": \"R08\", \"quote\": \"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\"}, {\"resource_id\": \"R08\", \"quote\": \"It emphasizes the relationship between algorithms and programming and introduces basic performance measures and analysis techniques for these problems.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796382802,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4420,
+   "completion_tokens": 202,
+   "total_tokens": 4622,
+   "prompt_tokens_details": {
+    "cached_tokens": 533
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T11:13:34.115343+00:00"
+}

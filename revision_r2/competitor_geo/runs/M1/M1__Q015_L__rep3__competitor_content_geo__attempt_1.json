@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q015_L__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:21:51.344011+00:00",
+ "response": {
+  "id": "chatcmpl-f7a21964-3cfa-406d-86bc-9d6756df37b8",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R46\", \"R29\", \"R42\"], \"answer\": \"The most relevant course is 5.12 Organic Chemistry I, which directly addresses the structure and reactivity of organic molecules. Its description states it focuses on 'the basic principles to understand the structure and reactivity of organic molecules,' covering substitution, elimination, and carbonyl chemistry. For deeper study, 5.13 Organic Chemistry II adds structure identification, stereochemistry, reaction mechanisms, and synthesis methods. 7.05 General Biochemistry applies organic principles to biological macromolecules and metabolic reactions.\", \"cited_resource_ids\": [\"R46\"], \"evidence_quotes\": [{\"resource_id\": \"R46\", \"quote\": \"5.12 is an introduction to organic chemistry, focusing primarily on the basic principles to understand the structure and reactivity of organic molecules.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401311,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7982,
+   "completion_tokens": 192,
+   "total_tokens": 8174,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:21:54.967560+00:00",
+ "elapsed_seconds": 3.623417675960809
+}

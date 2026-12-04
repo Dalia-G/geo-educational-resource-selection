@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q018_T__rep2__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:34:21.749753+00:00",
+ "response": {
+  "id": "chatcmpl-8fc665af-4d23-4ad0-81de-16a5b83bee8c",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R29\", \"R19\", \"R44\"], \"answer\": \"R29 (2.051: Introduction to Heat Transfer) is the only course whose description explicitly states it introduces heat-transfer principles, system behavior, analytical models, and thermal-system design. The course objectives include developing fundamental heat-transfer laws, exploring implications for system behavior, formulating models to study, analyze, and design heat-transfer systems, and building problem-solving skills for real-world engineering practice.\", \"cited_resource_ids\": [\"R29\"], \"evidence_quotes\": [{\"resource_id\": \"R29\", \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"}, {\"resource_id\": \"R29\", \"quote\": \"formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796402062,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7842,
+   "completion_tokens": 202,
+   "total_tokens": 8044,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:34:27.884825+00:00",
+ "elapsed_seconds": 6.134830457158387
+}

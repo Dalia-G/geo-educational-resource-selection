@@ -1,0 +1,34 @@
+{
+ "request_id": "Q018_T__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T11:44:45.742495+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-39b3f145-a9fd-4708-8e08-8028d0067050",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R05\", \"R09\", \"R02\"], \"answer\": \"R05, Introduction to Heat Transfer (MIT 2.051), directly matches all four elements of the query: heat-transfer principles, system behavior, analytical models, and thermal-system design. Its description states that the course develops the fundamental principles and laws of heat transfer and explores their implications for system behavior, then formulates models to study, analyze, and design heat transfer systems.\", \"cited_resource_ids\": [\"R05\"], \"evidence_quotes\": [{\"resource_id\": \"R05\", \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"}, {\"resource_id\": \"R05\", \"quote\": \"to formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796384717,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4752,
+   "completion_tokens": 187,
+   "total_tokens": 4939,
+   "prompt_tokens_details": {
+    "cached_tokens": 533
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T11:45:20.742796+00:00"
+}

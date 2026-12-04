@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_T__rep1__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:22:41.286562+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-0a814f3b-1262-4238-830f-f97e58f8a49e",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R05\", \"R09\", \"R02\"], \"answer\": \"R05 (2.051 Introduction to Heat Transfer) is an MIT Mechanical Engineering undergraduate course that directly addresses the query. Its description states it develops fundamental principles and laws of heat transfer, explores implications for system behavior, formulates models to study, analyze and design heat transfer systems, and builds problem‑solving skills for real‑world thermal‑system design.\", \"cited_resource_ids\": [\"R05\"], \"evidence_quotes\": [{\"resource_id\": \"R05\", \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"}, {\"resource_id\": \"R05\", \"quote\": \"formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401361,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3732,
+   "completion_tokens": 196,
+   "total_tokens": 3928,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:22:45.992625+00:00"
+}

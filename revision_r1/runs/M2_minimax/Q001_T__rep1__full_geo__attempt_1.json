@@ -1,0 +1,34 @@
+{
+ "request_id": "Q001_T__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T11:57:28.340871+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-2db04f92-1d2a-45d5-9078-7afa785b7968",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R11\", \"R10\"], \"answer\": \"R02, MIT 6.0001 Introduction to Computer Science and Programming in Python, directly matches the query. It is explicitly designed for beginners with little or no programming experience, teaches Python 3.5, and focuses on how computation can be used to solve problems while building confidence in writing small programs. R11 is a weaker supporting match because it covers computational problem solving, mathematical modeling of computational problems, and the relationship between algorithms and programming. R10 is a still weaker, more advanced match in computer science; it assumes prior coursework and focuses on database systems rather than beginner Python.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"intended for students with little or no programming experience\"}, {\"resource_id\": \"R02\", \"quote\": \"aims to provide students with an understanding of the role computation can play in solving problems\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796385478,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4746,
+   "completion_tokens": 215,
+   "total_tokens": 4961,
+   "prompt_tokens_details": {
+    "cached_tokens": 533
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T11:58:03.913446+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_A__rep3__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:57:23.121678+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-2a62efc2-6953-4d5e-8457-bdac720ebf4d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R07\", \"R10\"], \"answer\": \"R01 is the standard introductory Linear Algebra course whose description explicitly lists systems of equations, eigenvalues, and positive definite matrices as core topics, making it the best match for the query.\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \\\"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\\\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223443,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4506,
+   "completion_tokens": 137,
+   "total_tokens": 4643,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:57:28.540083+00:00"
+}

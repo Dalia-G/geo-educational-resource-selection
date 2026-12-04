@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_A__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:55:14.549408+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-4fb0e79d-4bc2-44ab-abcc-82569f54db07",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R08\", \"R18\"], \"answer\": \"R01 (18.06: Linear Algebra) directly covers all three requested topics — systems of linear equations, eigenvalues, and positive definite matrices — as stated in its description. It is a foundational undergraduate linear algebra course emphasizing matrix theory and applications across disciplines.\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223314,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2996,
+   "completion_tokens": 155,
+   "total_tokens": 3151,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:55:20.555895+00:00"
+}

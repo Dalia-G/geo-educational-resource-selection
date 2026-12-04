@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_L__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:52:26.557165+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-19a0c2d6-a6ab-4532-aadc-cf4e33ac065a",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R15\", \"R02\", \"R03\"],\n  \"answer\": \"R15 (2.051: Introduction to Heat Transfer) is the only course explicitly focused on heat transfer principles and thermal system analysis/design. Its description states it develops 'fundamental principles and laws of heat transfer' and aims to 'formulate the models necessary to study, analyze and design heat transfer systems.' R02 covers thermodynamics as a chemistry topic, which relates to heat but does not address engineering analysis or equipment design. R03 covers physical chemistry/quantum mechanics, which is even further removed from the query's engineering focus.\",\n  \"cited_resource_ids\": [\"R15\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R15\",\n      \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"\n    },\n    {\n      \"resource_id\": \"R15\",\n      \"quote\": \"formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223146,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2997,
+   "completion_tokens": 255,
+   "total_tokens": 3252,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:52:37.639546+00:00"
+}

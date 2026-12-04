@@ -1,0 +1,9 @@
+{
+ "request_id": "Q010_T__rep1__entity_structure_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T12:49:24.894830+00:00",
+ "http_status": 502,
+ "status": "transient_error",
+ "body": "",
+ "finished_utc": "2026-12-04T12:51:05.006307+00:00"
+}

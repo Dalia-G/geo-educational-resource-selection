@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:54:17.575781+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-250207e3-6d2c-4f1f-ae05-1a64a89276fb",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R05\", \"R10\", \"R02\"],\n  \"answer\": \"R05 is an Introduction to Heat Transfer course in Mechanical Engineering that explicitly develops fundamental heat-transfer principles and laws, explores their implications for system behavior, formulates analytical models to study and design heat-transfer systems, and builds problem-solving skills for real-world thermal-system design.\",\n  \"cited_resource_ids\": [\"R05\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R05\",\n      \"quote\": \"develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior; to formulate the models necessary to study, analyze and design heat transfer systems\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223257,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2992,
+   "completion_tokens": 170,
+   "total_tokens": 3162,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:54:32.383813+00:00"
+}

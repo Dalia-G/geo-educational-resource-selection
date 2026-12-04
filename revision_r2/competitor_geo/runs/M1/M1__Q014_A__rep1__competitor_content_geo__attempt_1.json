@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q014_A__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:19:28.915335+00:00",
+ "response": {
+  "id": "chatcmpl-9f7846cf-9cc7-4304-bc47-032645bc63c7",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R24\", \"R43\", \"R16\"], \"answer\": \"7.29J Cellular Neurobiology (R24) is the most appropriate course because its description explicitly covers cellular properties of neurons, neurochemistry, and information integration in the visual system — matching all three parts of the query. 9.01 Introduction to Neuroscience (R43) is a broader introduction to the mammalian nervous system that includes nerve cell function and sensory systems, making it a relevant but less specialized alternative. 7.012 Introduction to Biology (R16) includes neurobiology among its distinctive topics, offering some coverage but at an introductory biology level.\", \"cited_resource_ids\": [\"R24\"], \"evidence_quotes\": [{\"resource_id\": \"R24\", \"quote\": \"Emphasis is placed on the cellular properties of neurons and other excitable cells.\"}, {\"resource_id\": \"R24\", \"quote\": \"Topics covered include the structure and biophysical properties of excitable cells, synaptic transmission, neurochemistry, neurodevelopment, and the integration of information in simple systems and the visual system.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401169,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7952,
+   "completion_tokens": 259,
+   "total_tokens": 8211,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:19:33.926846+00:00",
+ "elapsed_seconds": 5.011406530160457
+}

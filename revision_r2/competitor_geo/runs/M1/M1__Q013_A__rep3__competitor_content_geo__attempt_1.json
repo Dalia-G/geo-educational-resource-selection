@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q013_A__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:27:27.342979+00:00",
+ "response": {
+  "id": "chatcmpl-57fafa6e-0ecd-46a0-b4d7-2058f73566a0",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R14\", \"R22\", \"R13\"], \"answer\": \"The Genetics course (7.03) directly addresses the query: its description lists \\\"use of genetic methods to analyze protein function\\\" and \\\"biological variation resulting from recombination, mutation, and selection\\\" among core topics. It covers principles of genetics applied to molecules, cells, and multicellular organisms, making it the best fit. The introductory biology courses (7.012, 7.013) also cover genetics and molecular biology broadly, but 7.03 is specifically focused on genetic analysis of protein function and variation.\", \"cited_resource_ids\": [\"R14\"], \"evidence_quotes\": [{\"resource_id\": \"R14\", \"quote\": \"use of genetic methods to analyze protein function, gene regulation, and inherited disease\"}, {\"resource_id\": \"R14\", \"quote\": \"biological variation resulting from recombination, mutation, and selection\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401647,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7965,
+   "completion_tokens": 217,
+   "total_tokens": 8182,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:27:35.599676+00:00",
+ "elapsed_seconds": 8.256374691147357
+}

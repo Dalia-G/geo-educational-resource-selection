@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_L__rep2__target_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:17:16.323968+00:00",
+ "response": {
+  "id": "chatcmpl-ebedccc0-2cd6-4f19-814f-97470334cda7",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R45\", \"R24\", \"R11\"], \"answer\": \"18.06 Linear Algebra is the canonical MIT course on matrix theory and linear algebra, explicitly emphasizing topics useful in other disciplines such as systems of equations, vector spaces, determinants, eigenvalues, and positive definite matrices. This makes it the strongest fit for learning matrix-based methods applicable across scientific and technical fields.\", \"cited_resource_ids\": [\"R45\"], \"evidence_quotes\": [{\"resource_id\": \"R45\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401036,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7942,
+   "completion_tokens": 174,
+   "total_tokens": 8116,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:17:19.526451+00:00",
+ "elapsed_seconds": 3.202381433919072
+}

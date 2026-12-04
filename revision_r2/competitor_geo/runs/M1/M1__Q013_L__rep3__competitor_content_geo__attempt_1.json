@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q013_L__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:15:06.078153+00:00",
+ "response": {
+  "id": "chatcmpl-5fc21871-052a-456a-88f2-60987c167447",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R13\", \"R02\", \"R19\"], \"answer\": \"R13 (7.03 Genetics) is the strongest match because its description explicitly lists structure and function of genes, biological variation, gene regulation, and inherited disease, covering the molecular and organism-level study of genetic variation and disorders. R02 (7.016 Introductory Biology) and R19 (7.013 Introductory Biology) also cover core genetics, molecular biology, and inherited diseases, but 7.03 is the dedicated genetics course.\", \"cited_resource_ids\": [\"R13\"], \"evidence_quotes\": [{\"resource_id\": \"R13\", \"quote\": \"topics include structure and function of genes, chromosomes and genomes, biological variation resulting from recombination, mutation, and selection, population genetics, use of genetic methods to analyze protein function, gene regulation, and inherited disease\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400906,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 8001,
+   "completion_tokens": 211,
+   "total_tokens": 8212,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:15:12.856654+00:00",
+ "elapsed_seconds": 6.778180584777147
+}

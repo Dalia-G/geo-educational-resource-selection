@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_L__rep3__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:24:22.346989+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-9542dea3-c1f6-4a3d-a411-dca0ec524592",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R06\", \"R03\", \"R05\"], \"answer\": \"18.06 Linear Algebra is a foundational course focused on matrix theory and linear algebra with explicit emphasis on topics useful across other disciplines, such as systems of equations, vector spaces, determinants, eigenvalues, and positive definite matrices.\", \"cited_resource_ids\": [\"R06\"], \"evidence_quotes\": [{\"resource_id\": \"R06\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401462,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3733,
+   "completion_tokens": 159,
+   "total_tokens": 3892,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:24:27.235324+00:00"
+}

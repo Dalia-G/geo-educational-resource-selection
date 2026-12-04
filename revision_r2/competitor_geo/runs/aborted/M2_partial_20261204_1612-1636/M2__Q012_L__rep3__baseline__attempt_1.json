@@ -1,0 +1,8 @@
+{
+ "request_id": "M2__Q012_L__rep3__baseline",
+ "attempt": 1,
+ "status": "transient_error",
+ "started_utc": "2026-12-04T16:19:43.503118+00:00",
+ "error_type": "interrupted_by_session_budget",
+ "finished_utc": "2026-12-04T16:24:49.434851+00:00"
+}

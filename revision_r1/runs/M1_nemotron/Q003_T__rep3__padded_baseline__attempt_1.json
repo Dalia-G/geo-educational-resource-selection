@@ -1,0 +1,37 @@
+{
+ "request_id": "Q003_T__rep3__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:56:07.913619+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-f4dc8f1b-fd72-4d5e-9652-0e2696110b4d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R06\", \"R04\", \"R01\"],\n  \"answer\": \"R06 is the first course in the physics curriculum and explicitly covers force, momentum, torque, angular momentum, and conservation laws of energy, momentum, and angular momentum as its core concepts. It uses both force and conservation law approaches to solve mechanics problems.\",\n  \"cited_resource_ids\": [\"R06\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R06\",\n      \"quote\": \"Historically, a set of core concepts—space, time, mass, force, momentum, torque, and angular momentum—were introduced in classical mechanics in order to solve the most famous physics problem, the motion of the planets.\"\n    },\n    {\n      \"resource_id\": \"R06\",\n      \"quote\": \"Conservation laws involving energy, momentum and angular momentum provided a second parallel approach to solving many of the same problems.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223368,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4500,
+   "completion_tokens": 219,
+   "total_tokens": 4719,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:56:22.069647+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q007_L__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:19:26.782959+00:00",
+ "response": {
+  "id": "chatcmpl-d201a43e-d1bd-4a71-8d7f-46f10063543b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R08\", \"R43\", \"R29\"], \"answer\": \"6.046J is an intermediate course explicitly focused on techniques for the design and analysis of efficient algorithms, covering divide-and-conquer, randomization, dynamic programming, greedy algorithms, and complexity. It directly matches the goal of learning how to choose and analyze algorithms and data structures for computational problems.\", \"cited_resource_ids\": [\"R08\"], \"evidence_quotes\": [{\"resource_id\": \"R08\", \"quote\": \"This is an intermediate algorithms course with an emphasis on teaching techniques for the design and analysis of efficient algorithms, emphasizing methods of application.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401167,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 8011,
+   "completion_tokens": 152,
+   "total_tokens": 8163,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:19:30.267153+00:00",
+ "elapsed_seconds": 3.4836247069761157
+}

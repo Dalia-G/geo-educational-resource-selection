@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_A__rep1__entity_structure_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:29:55.182489+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-03f8cadf-4d2b-4095-b970-36bef9683061",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R01\", \"R04\"], \"answer\": \"The MIT Linear Algebra course (18.06) directly covers all three requested topics. Its description explicitly lists systems of equations, eigenvalues, and positive definite matrices as emphasis areas, making it the definitive match.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401795,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3614,
+   "completion_tokens": 143,
+   "total_tokens": 3757,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:29:58.227987+00:00"
+}

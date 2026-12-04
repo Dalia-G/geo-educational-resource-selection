@@ -1,0 +1,34 @@
+{
+ "request_id": "Q007_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T13:04:49.539844+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-915f8cd5-16a1-445d-ade2-c32ec2b5aacb",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R17\", \"R18\", \"R15\"], \"answer\": \"R17, 6.006: Introduction to Algorithms, is the direct match. It covers mathematical modeling of computational problems, common algorithms, algorithmic paradigms, data structures, and basic performance measures and analysis techniques.\", \"cited_resource_ids\": [\"R17\"], \"evidence_quotes\": [{\"resource_id\": \"R17\", \"quote\": \"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\"}, {\"resource_id\": \"R17\", \"quote\": \"It emphasizes the relationship between algorithms and programming and introduces basic performance measures and analysis techniques for these problems.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796389524,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4420,
+   "completion_tokens": 163,
+   "total_tokens": 4583,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T13:05:26.692788+00:00"
+}

@@ -1,0 +1,34 @@
+{
+ "request_id": "Q018_A__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-03T10:04:37.351023+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-ddfb28c4-24bb-48b8-bccf-6464ccb38b2d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R15\", \"R11\", \"R03\"], \"answer\": \"R15, 2.051: Introduction to Heat Transfer, is the direct match for your goal. It develops heat-transfer principles and laws, then applies them to formulate models for studying, analyzing, and designing thermal systems, with an emphasis on real-world engineering practice. For supporting context, R11 covers thermodynamics and energy-related chemical principles, while R03 provides engineering analysis foundations in mechanics, forces, deformation, and material properties. These are supporting resources rather than substitutes for a dedicated heat-transfer course.\", \"cited_resource_ids\": [\"R15\"], \"evidence_quotes\": [{\"resource_id\": \"R15\", \"quote\": \"The objectives of this integrated subject are to develop the fundamental principles and laws of heat transfer and to explore the implications of these principles for system behavior\"}, {\"resource_id\": \"R15\", \"quote\": \"to formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796292296,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4427,
+   "completion_tokens": 219,
+   "total_tokens": 4646,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-03T10:05:00.856216+00:00"
+}

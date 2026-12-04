@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep3__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:16:24.743005+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-e623351e-353e-407a-994b-b9fcc1af3b78",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R11\", \"R02\", \"R05\"], \"answer\": \"R11 (18.06: Linear Algebra) explicitly covers matrix theory and linear algebra with emphasis on systems of equations, vector spaces, determinants, and eigenvalues, matching all requested topics.\", \"cited_resource_ids\": [\"R11\"], \"evidence_quotes\": [{\"resource_id\": \"R11\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400984,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2991,
+   "completion_tokens": 152,
+   "total_tokens": 3143,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:16:29.747545+00:00"
+}

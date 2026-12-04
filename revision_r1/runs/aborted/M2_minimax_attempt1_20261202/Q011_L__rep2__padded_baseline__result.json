@@ -1,0 +1,12 @@
+{
+ "schedule": {
+  "sequence": "10",
+  "request_id": "Q011_L__rep2__padded_baseline",
+  "block_id": "Q011_L__rep2",
+  "query_id": "Q011_L",
+  "repetition": "2",
+  "condition": "padded_baseline"
+ },
+ "status": "transport_exhausted",
+ "attempts": 4
+}

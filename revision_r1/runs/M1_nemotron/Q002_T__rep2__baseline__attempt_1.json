@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:23:40.544597+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-98beeb26-c11a-4083-91e5-83b04bb7718f",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R02\", \"R07\", \"R11\"],\n  \"answer\": \"R02 (18.06: Linear Algebra) directly matches the query. Its description states it is a basic subject on matrix theory and linear algebra with emphasis on systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\",\n  \"cited_resource_ids\": [\"R02\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R02\",\n      \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221420,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2991,
+   "completion_tokens": 178,
+   "total_tokens": 3169,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:23:43.337669+00:00"
+}

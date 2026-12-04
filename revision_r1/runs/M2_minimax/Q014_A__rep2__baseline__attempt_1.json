@@ -1,0 +1,9 @@
+{
+ "request_id": "Q014_A__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T10:58:32.043225+00:00",
+ "http_status": 502,
+ "status": "transient_error",
+ "body": "",
+ "finished_utc": "2026-12-04T11:00:12.142921+00:00"
+}

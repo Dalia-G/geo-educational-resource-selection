@@ -1,0 +1,9 @@
+{
+ "request_id": "Q006_L__rep1__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:59:59.942059+00:00",
+ "http_status": 502,
+ "status": "transient_error",
+ "body": "{\"type\":\"about:blank\",\"title\":\"Bad Gateway\",\"status\":502,\"detail\":\"Upstream request failed.\"}\n",
+ "finished_utc": "2026-12-02T15:00:00.030304+00:00"
+}

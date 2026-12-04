@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q001_L__rep1__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:23:30.989799+00:00",
+ "response": {
+  "id": "chatcmpl-43726f95-672c-4d4e-9872-cb2c0389c200",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R26\", \"R48\", \"R35\"], \"answer\": \"Resource R26 is the best match because it is explicitly aimed at students with little to no programming experience and uses Python 3 to teach writing simple programs that accomplish useful goals.\", \"cited_resource_ids\": [\"R26\"], \"evidence_quotes\": [{\"resource_id\": \"R26\", \"quote\": \"This subject is aimed at students with little to no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems. It also aims to help students, regardless of their major, feel justifiably confident in their ability to write simple programs that allow them to accomplish useful goals. The class will use the Python 3 programming language.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401411,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7842,
+   "completion_tokens": 176,
+   "total_tokens": 8018,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:23:37.726421+00:00",
+ "elapsed_seconds": 6.736269391607493
+}

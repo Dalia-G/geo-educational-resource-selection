@@ -1,0 +1,8 @@
+{
+ "request_id": "Q011_A__rep2__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-03T10:51:53.499916+00:00",
+ "status": "transient_error",
+ "error": "ReadTimeout: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Read timed out. (read timeout=240)",
+ "finished_utc": "2026-12-04T10:42:11.860007+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "Q018_T__rep2__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:02:45.033407+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-0388a409-07e3-40c8-863f-0d02973d5752",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R07\", \"R6\", \"R11\"], \"answer\": \"Resource R07, Introduction to Heat Transfer, directly matches the query requirements by covering heat-transfer principles, system behavior, analytical models, and thermal-system design. It is a core course in Mechanical Engineering focused on these concepts.\\n\\n\\\"This course is an introduction to the principal concepts and methods of heat transfer.\\\"\\n\\\"to formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\\\"\", \"cited_resource_ids\": [\"R07\"], \"evidence_quotes\": [{\"resource_id\": \"R07\", \"quote\": \"This course is an introduction to the principal concepts and methods of heat transfer.\"}, {\"resource_id\": \"R07\", \"quote\": \"to formulate the models necessary to study, analyze and design heat transfer systems through the application of these principles\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796223765,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4537,
+   "completion_tokens": 205,
+   "total_tokens": 4742,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:02:47.690373+00:00"
+}

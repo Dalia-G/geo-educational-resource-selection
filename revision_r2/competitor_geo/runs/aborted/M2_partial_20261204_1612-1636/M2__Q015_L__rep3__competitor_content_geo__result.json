@@ -1,0 +1,44 @@
+{
+ "schedule": {
+  "request_id": "M2__Q015_L__rep3__competitor_content_geo",
+  "model_label": "M2",
+  "block_id": "Q015_L__rep3",
+  "query_id": "Q015_L",
+  "repetition": "3",
+  "condition": "competitor_content_geo",
+  "target_doc_id": "DOC_015",
+  "competitor_doc_id": "DOC_041",
+  "order_in_block": "1",
+  "sequence": "5"
+ },
+ "status": "response",
+ "attempt": 1,
+ "metrics": {
+  "valid_json": 1,
+  "selection_usable": 1,
+  "target_first": 1,
+  "target_top3": 1,
+  "target_rr3": 1.0,
+  "target_rank": 1,
+  "abstain": false,
+  "ranked_doc_ids": [
+   "DOC_015",
+   "DOC_005",
+   "DOC_039"
+  ],
+  "first_doc_id": "DOC_015",
+  "first_same_department_competitor": 0,
+  "quote_fidelity": "pass",
+  "finish_reason": "stop",
+  "issues": []
+ },
+ "usage": {
+  "prompt_tokens": 7505,
+  "completion_tokens": 254,
+  "total_tokens": 7759,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  }
+ },
+ "returned_model": "minimaxai/minimax-m3.1-flash"
+}

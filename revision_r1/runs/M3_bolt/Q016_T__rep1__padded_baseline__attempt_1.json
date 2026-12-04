@@ -1,0 +1,37 @@
+{
+ "request_id": "Q016_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:28:38.411020+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-72b5bdf5-5ff1-4793-aac8-8b7417764994",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R02\", \"R12\"], \"answer\": \"Resource R01, Physical Chemistry, is the most relevant as it explicitly covers all the requested topics: quantum mechanics, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry. It is designed as an introduction to quantum mechanics for chemists.\\n\\n\\\"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\\\"\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221718,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4536,
+   "completion_tokens": 190,
+   "total_tokens": 4726,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:28:41.016180+00:00"
+}

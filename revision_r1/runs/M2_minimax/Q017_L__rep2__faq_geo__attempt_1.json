@@ -1,0 +1,9 @@
+{
+ "request_id": "Q017_L__rep2__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T13:05:29.942296+00:00",
+ "http_status": 503,
+ "status": "transient_error",
+ "body": "{\"error\": {\"message\": \"content safety screening is temporarily unavailable\"}}",
+ "finished_utc": "2026-12-04T13:06:01.041254+00:00"
+}

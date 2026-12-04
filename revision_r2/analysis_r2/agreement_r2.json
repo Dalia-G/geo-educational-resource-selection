@@ -1,0 +1,301 @@
+{
+ "llm_judge_n": 256,
+ "llm_vs_first_all": {
+  "claim_support": {
+   "n": 256,
+   "percent_agreement": 0.875,
+   "cohen_kappa": 0.6097560975609756,
+   "gwet_ac1": 0.8516909262075458,
+   "reference_fail": 36,
+   "other_fail": 64,
+   "binary_n": 256,
+   "tp": 34,
+   "fn": 2,
+   "tn": 190,
+   "fp": 30,
+   "sensitivity_fail": 0.9444444444444444,
+   "specificity_fail": 0.8636363636363636
+  },
+  "no_contradiction": {
+   "n": 256,
+   "percent_agreement": 0.984375,
+   "cohen_kappa": -0.007874015748031496,
+   "gwet_ac1": 0.9842529371962847,
+   "reference_fail": 2,
+   "other_fail": 2,
+   "binary_n": 256,
+   "tp": 0,
+   "fn": 2,
+   "tn": 252,
+   "fp": 2,
+   "sensitivity_fail": 0.0,
+   "specificity_fail": 0.9921259842519685
+  },
+  "evidence_support": {
+   "n": 256,
+   "percent_agreement": 0.94140625,
+   "cohen_kappa": 0.18018787361229718,
+   "gwet_ac1": 0.939234977865866,
+   "reference_fail": 10,
+   "other_fail": 9,
+   "binary_n": 256,
+   "tp": 2,
+   "fn": 8,
+   "tn": 239,
+   "fp": 7,
+   "sensitivity_fail": 0.2,
+   "specificity_fail": 0.9715447154471545
+  },
+  "query_responsiveness": {
+   "n": 256,
+   "percent_agreement": 1.0,
+   "cohen_kappa": NaN,
+   "gwet_ac1": 1.0,
+   "reference_fail": 0,
+   "other_fail": 0,
+   "binary_n": 256,
+   "tp": 0,
+   "fn": 0,
+   "tn": 256,
+   "fp": 0,
+   "sensitivity_fail": null,
+   "specificity_fail": 1.0
+  }
+ },
+ "llm_vs_first_sr_subset": {
+  "claim_support": {
+   "n": 162,
+   "percent_agreement": 0.8518518518518519,
+   "cohen_kappa": 0.5923673726148039,
+   "gwet_ac1": 0.8201581941810445,
+   "reference_fail": 25,
+   "other_fail": 49,
+   "binary_n": 162,
+   "tp": 25,
+   "fn": 0,
+   "tn": 113,
+   "fp": 24,
+   "sensitivity_fail": 1.0,
+   "specificity_fail": 0.8248175182481752
+  },
+  "no_contradiction": {
+   "n": 162,
+   "percent_agreement": 0.9814814814814815,
+   "cohen_kappa": -0.008298755186718354,
+   "gwet_ac1": 0.9813100285541231,
+   "reference_fail": 1,
+   "other_fail": 2,
+   "binary_n": 162,
+   "tp": 0,
+   "fn": 1,
+   "tn": 159,
+   "fp": 2,
+   "sensitivity_fail": 0.0,
+   "specificity_fail": 0.9875776397515528
+  },
+  "evidence_support": {
+   "n": 162,
+   "percent_agreement": 0.9320987654320988,
+   "cohen_kappa": 0.23255813953488397,
+   "gwet_ac1": 0.9289622387658086,
+   "reference_fail": 6,
+   "other_fail": 9,
+   "binary_n": 162,
+   "tp": 2,
+   "fn": 4,
+   "tn": 149,
+   "fp": 7,
+   "sensitivity_fail": 0.3333333333333333,
+   "specificity_fail": 0.9551282051282052
+  },
+  "query_responsiveness": {
+   "n": 162,
+   "percent_agreement": 1.0,
+   "cohen_kappa": NaN,
+   "gwet_ac1": 1.0,
+   "reference_fail": 0,
+   "other_fail": 0,
+   "binary_n": 162,
+   "tp": 0,
+   "fn": 0,
+   "tn": 162,
+   "fp": 0,
+   "sensitivity_fail": null,
+   "specificity_fail": 1.0
+  }
+ },
+ "llm_scope_all_llm_fails": {
+  "other_only": 54,
+  "both": 1,
+  "target_only": 9
+ },
+ "llm_scope_where_both_fail": {
+  "other_only": 29,
+  "both": 1,
+  "target_only": 4
+ },
+ "llm_scope_sr_subset": {
+  "other_only": 20,
+  "both": 1,
+  "target_only": 4
+ },
+ "llm_sr_subset_complete": 162,
+ "llm_claim_support_by_condition": {
+  "baseline": {
+   "pass": 45,
+   "fail": 16
+  },
+  "entity_structure_geo": {
+   "pass": 52,
+   "fail": 11
+  },
+  "faq_geo": {
+   "pass": 51,
+   "fail": 13
+  },
+  "full_geo": {
+   "fail": 24,
+   "pass": 44
+  }
+ },
+ "second_rater_n": 162,
+ "second_vs_first": {
+  "claim_support": {
+   "n": 162,
+   "percent_agreement": 0.8888888888888888,
+   "cohen_kappa": 0.668372569089048,
+   "gwet_ac1": 0.8668508350361297,
+   "reference_fail": 25,
+   "other_fail": 24,
+   "binary_n": 147,
+   "tp": 22,
+   "fn": 1,
+   "tn": 122,
+   "fp": 2,
+   "sensitivity_fail": 0.9565217391304348,
+   "specificity_fail": 0.9838709677419355
+  },
+  "no_contradiction": {
+   "n": 162,
+   "percent_agreement": 0.9938271604938271,
+   "cohen_kappa": 0.0,
+   "gwet_ac1": 0.9938081087020917,
+   "reference_fail": 1,
+   "other_fail": 0,
+   "binary_n": 162,
+   "tp": 0,
+   "fn": 1,
+   "tn": 161,
+   "fp": 0,
+   "sensitivity_fail": 0.0,
+   "specificity_fail": 1.0
+  },
+  "evidence_support": {
+   "n": 162,
+   "percent_agreement": 0.9629629629629629,
+   "cohen_kappa": 0.0,
+   "gwet_ac1": 0.9622773314704854,
+   "reference_fail": 6,
+   "other_fail": 0,
+   "binary_n": 162,
+   "tp": 0,
+   "fn": 6,
+   "tn": 156,
+   "fp": 0,
+   "sensitivity_fail": 0.0,
+   "specificity_fail": 1.0
+  },
+  "query_responsiveness": {
+   "n": 162,
+   "percent_agreement": 1.0,
+   "cohen_kappa": NaN,
+   "gwet_ac1": 1.0,
+   "reference_fail": 0,
+   "other_fail": 0,
+   "binary_n": 162,
+   "tp": 0,
+   "fn": 0,
+   "tn": 162,
+   "fp": 0,
+   "sensitivity_fail": null,
+   "specificity_fail": 1.0
+  }
+ },
+ "second_vs_llm": {
+  "claim_support": {
+   "n": 162,
+   "percent_agreement": 0.8333333333333334,
+   "cohen_kappa": 0.6083803384367447,
+   "gwet_ac1": 0.7894914153020587,
+   "reference_fail": 24,
+   "other_fail": 49,
+   "binary_n": 147,
+   "tp": 24,
+   "fn": 0,
+   "tn": 111,
+   "fp": 12,
+   "sensitivity_fail": 1.0,
+   "specificity_fail": 0.9024390243902439
+  },
+  "no_contradiction": {
+   "n": 162,
+   "percent_agreement": 0.9876543209876543,
+   "cohen_kappa": 0.0,
+   "gwet_ac1": 0.9875781160142622,
+   "reference_fail": 0,
+   "other_fail": 2,
+   "binary_n": 162,
+   "tp": 0,
+   "fn": 0,
+   "tn": 160,
+   "fp": 2,
+   "sensitivity_fail": null,
+   "specificity_fail": 0.9876543209876543
+  },
+  "evidence_support": {
+   "n": 162,
+   "percent_agreement": 0.9444444444444444,
+   "cohen_kappa": 0.0,
+   "gwet_ac1": 0.9429024583663759,
+   "reference_fail": 0,
+   "other_fail": 9,
+   "binary_n": 162,
+   "tp": 0,
+   "fn": 0,
+   "tn": 153,
+   "fp": 9,
+   "sensitivity_fail": null,
+   "specificity_fail": 0.9444444444444444
+  },
+  "query_responsiveness": {
+   "n": 162,
+   "percent_agreement": 1.0,
+   "cohen_kappa": NaN,
+   "gwet_ac1": 1.0,
+   "reference_fail": 0,
+   "other_fail": 0,
+   "binary_n": 162,
+   "tp": 0,
+   "fn": 0,
+   "tn": 162,
+   "fp": 0,
+   "sensitivity_fail": null,
+   "specificity_fail": 1.0
+  }
+ },
+ "second_rater_scope_all_fails": {
+  "other_only": 20,
+  "both": 1,
+  "target_only": 3
+ },
+ "second_rater_scope_where_both_fail": {
+  "other_only": 18,
+  "both": 1,
+  "target_only": 3
+ },
+ "second_rater_cs_counts": {
+  "uncertain": 15,
+  "pass": 123,
+  "fail": 24
+ }
+}

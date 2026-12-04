@@ -1,0 +1,34 @@
+{
+ "request_id": "Q002_T__rep1__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T11:22:36.038348+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-413e126c-2178-4478-82de-ddcd3893da28",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R16\", \"R01\", \"R02\"], \"answer\": \"R16, 18.06: Linear Algebra, is the direct match for every topic listed in the query. Its description explicitly identifies matrix theory, systems of equations, vector spaces, determinants, and eigenvalues as core course content. R01 and R02 are weaker alternatives: both are mathematics courses, but their supplied descriptions emphasize probability, statistics, discrete applied mathematics, and related areas rather than the requested linear algebra topics.\", \"cited_resource_ids\": [\"R16\"], \"evidence_quotes\": [{\"resource_id\": \"R16\", \"quote\": \"This is a basic subject on matrix theory and linear algebra.\"}, {\"resource_id\": \"R16\", \"quote\": \"including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796383387,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4420,
+   "completion_tokens": 185,
+   "total_tokens": 4605,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T11:23:11.317966+00:00"
+}

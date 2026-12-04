@@ -1,0 +1,10 @@
+{
+ "request_id": "M2__Q005_L__rep3__competitor_full_geo",
+ "attempt": 3,
+ "status": "transient_error",
+ "started_utc": "2026-12-04T16:17:01.815730+00:00",
+ "http_status": 502,
+ "error_body": "",
+ "finished_utc": "2026-12-04T16:18:42.157478+00:00",
+ "elapsed_seconds": 100.34080171072856
+}

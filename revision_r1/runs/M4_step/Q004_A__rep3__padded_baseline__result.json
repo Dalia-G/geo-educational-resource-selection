@@ -1,0 +1,42 @@
+{
+ "schedule": {
+  "sequence": "385",
+  "request_id": "Q004_A__rep3__padded_baseline",
+  "block_id": "Q004_A__rep3",
+  "query_id": "Q004_A",
+  "repetition": "3",
+  "condition": "padded_baseline"
+ },
+ "status": "response",
+ "attempt": 1,
+ "metrics": {
+  "selection_usable": false,
+  "first_selection_success": 0,
+  "abstain": null,
+  "ranked_doc_ids": [],
+  "ranked_grades": [],
+  "rr_at_3": 0.0,
+  "recall_at_3": 0.0,
+  "target_hit_at_1": 0,
+  "target_hit_at_3": 0,
+  "target_rr_at_3": 0.0,
+  "target_rank_within_top3": null,
+  "quote_fidelity": "not_evaluable",
+  "issues": [
+   "Response is not valid JSON"
+  ],
+  "finish_reason": "length"
+ },
+ "usage": {
+  "prompt_tokens": 4311,
+  "completion_tokens": 2048,
+  "total_tokens": 6359,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2048
+  }
+ },
+ "returned_model": "stepfun-ai/step-5-preview"
+}

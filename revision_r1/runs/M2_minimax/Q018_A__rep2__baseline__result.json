@@ -1,0 +1,45 @@
+{
+ "schedule": {
+  "sequence": "461",
+  "request_id": "Q018_A__rep2__baseline",
+  "block_id": "Q018_A__rep2",
+  "query_id": "Q018_A",
+  "repetition": "2",
+  "condition": "baseline"
+ },
+ "status": "response",
+ "attempt": 1,
+ "metrics": {
+  "selection_usable": true,
+  "first_selection_success": 1,
+  "abstain": false,
+  "ranked_doc_ids": [
+   "DOC_018",
+   "DOC_017",
+   "DOC_005"
+  ],
+  "ranked_grades": [
+   3,
+   0,
+   1
+  ],
+  "rr_at_3": 1.0,
+  "recall_at_3": 1.0,
+  "target_hit_at_1": 1,
+  "target_hit_at_3": 1,
+  "target_rr_at_3": 1.0,
+  "target_rank_within_top3": 1,
+  "quote_fidelity": "pass",
+  "issues": [],
+  "finish_reason": "stop"
+ },
+ "usage": {
+  "prompt_tokens": 2935,
+  "completion_tokens": 221,
+  "total_tokens": 3156,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  }
+ },
+ "returned_model": "minimaxai/minimax-m3.1-flash"
+}

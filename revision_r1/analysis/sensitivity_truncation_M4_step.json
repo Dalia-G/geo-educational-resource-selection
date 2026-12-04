@@ -1,0 +1,206 @@
+{
+ "descriptive": {
+  "baseline": {
+   "received": 162,
+   "truncated": 53,
+   "complete": 109,
+   "success_complete": 108
+  },
+  "full_geo": {
+   "received": 162,
+   "truncated": 54,
+   "complete": 108,
+   "success_complete": 105
+  },
+  "padded_baseline": {
+   "received": 162,
+   "truncated": 60,
+   "complete": 102,
+   "success_complete": 101
+  },
+  "faq_geo": {
+   "received": 161,
+   "truncated": 77,
+   "complete": 84,
+   "success_complete": 83
+  },
+  "entity_structure_geo": {
+   "received": 162,
+   "truncated": 70,
+   "complete": 92,
+   "success_complete": 92
+  }
+ },
+ "truncation_contrasts": {
+  "primary_geo_vs_baseline": {
+   "entity_structure_geo": {
+    "diff_pp": 10.493827160493826,
+    "ci95": [
+     0.6172839506172841,
+     20.37037037037037
+    ],
+    "ci90": [
+     2.4691358024691357,
+     19.1358024691358
+    ],
+    "p": 0.078125,
+    "nonzero_blocks": 12,
+    "blocks_used": 18,
+    "equivalent_10pp": false,
+    "holm_p": 0.15625
+   },
+   "faq_geo": {
+    "diff_pp": 15.432098765432098,
+    "ci95": [
+     6.790123456790123,
+     24.074074074074073
+    ],
+    "ci90": [
+     8.641975308641975,
+     22.839506172839506
+    ],
+    "p": 0.00482177734375,
+    "nonzero_blocks": 15,
+    "blocks_used": 18,
+    "equivalent_10pp": false,
+    "holm_p": 0.01446533203125
+   },
+   "full_geo": {
+    "diff_pp": 0.6172839506172839,
+    "ci95": [
+     -7.4074074074074066,
+     8.024691358024691
+    ],
+    "ci90": [
+     -6.17283950617284,
+     6.790123456790123
+    ],
+    "p": 1.0,
+    "nonzero_blocks": 14,
+    "blocks_used": 18,
+    "equivalent_10pp": true,
+    "holm_p": 1
+   }
+  },
+  "length_contrasts": {
+   "padded_vs_baseline": {
+    "diff_pp": 4.320987654320987,
+    "ci95": [
+     -3.703703703703704,
+     12.962962962962962
+    ],
+    "ci90": [
+     -2.469135802469136,
+     11.11111111111111
+    ],
+    "p": 0.4110107421875,
+    "nonzero_blocks": 15,
+    "blocks_used": 18,
+    "equivalent_10pp": false,
+    "holm_p": 0.68359375
+   },
+   "full_vs_padded": {
+    "diff_pp": -3.7037037037037033,
+    "ci95": [
+     -9.876543209876543,
+     1.8518518518518516
+    ],
+    "ci90": [
+     -8.641975308641975,
+     1.2345679012345678
+    ],
+    "p": 0.341796875,
+    "nonzero_blocks": 12,
+    "blocks_used": 18,
+    "equivalent_10pp": true,
+    "holm_p": 0.68359375
+   }
+  }
+ },
+ "success_given_complete_contrasts": {
+  "primary_geo_vs_baseline": {
+   "entity_structure_geo": {
+    "diff_pp": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci90": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "nonzero_blocks": 0,
+    "blocks_used": 18,
+    "equivalent_10pp": true,
+    "holm_p": 1
+   },
+   "faq_geo": {
+    "diff_pp": -1.0416666666666665,
+    "ci95": [
+     -3.125,
+     0.0
+    ],
+    "ci90": [
+     -3.125,
+     0.0
+    ],
+    "p": 1.0,
+    "nonzero_blocks": 1,
+    "blocks_used": 16,
+    "equivalent_10pp": true,
+    "holm_p": 1
+   },
+   "full_geo": {
+    "diff_pp": -0.9259259259259258,
+    "ci95": [
+     -2.7777777777777777,
+     0.0
+    ],
+    "ci90": [
+     -2.7777777777777777,
+     0.0
+    ],
+    "p": 1.0,
+    "nonzero_blocks": 1,
+    "blocks_used": 18,
+    "equivalent_10pp": true,
+    "holm_p": 1
+   }
+  },
+  "length_contrasts": {
+   "padded_vs_baseline": {
+    "diff_pp": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci90": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "nonzero_blocks": 0,
+    "blocks_used": 17,
+    "equivalent_10pp": true,
+    "holm_p": 1
+   },
+   "full_vs_padded": {
+    "diff_pp": 0.326797385620915,
+    "ci95": [
+     -1.9607843137254901,
+     2.941176470588235
+    ],
+    "ci90": [
+     -1.30718954248366,
+     2.287581699346405
+    ],
+    "p": 1.0,
+    "nonzero_blocks": 2,
+    "blocks_used": 17,
+    "equivalent_10pp": true,
+    "holm_p": 1
+   }
+  }
+ }
+}

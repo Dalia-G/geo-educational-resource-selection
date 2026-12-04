@@ -1,0 +1,37 @@
+{
+ "request_id": "Q014_A__rep3__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:19:53.716036+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-f47c3d7e-466e-46fc-a4d8-2a789a4b758d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R09\", \"R08\", \"R14\"], \"answer\": \"R09 (Cellular Neurobiology, 7.29J) is the most appropriate course because its description explicitly emphasizes cellular properties of neurons and excitable cells, neurochemistry, and integration of information in simple systems and the visual system. R08 (Introduction to Biology, 7.012) includes neurobiology as a distinctive focus alongside core cell and molecular biology, providing relevant foundational coverage. R14 (Genetics, 7.03) covers molecular and cellular genetics, which can support study of neuronal function but does not address neurochemistry or visual information integration directly.\", \"cited_resource_ids\": [\"R09\"], \"evidence_quotes\": [{\"resource_id\": \"R09\", \"quote\": \"Emphasis is placed on the cellular properties of neurons and other excitable cells. Topics covered include the structure and biophysical properties of excitable cells, synaptic transmission, neurochemistry, neurodevelopment, and the integration of information in simple systems and the visual system.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401193,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4964,
+   "completion_tokens": 248,
+   "total_tokens": 5212,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:20:00.298212+00:00"
+}

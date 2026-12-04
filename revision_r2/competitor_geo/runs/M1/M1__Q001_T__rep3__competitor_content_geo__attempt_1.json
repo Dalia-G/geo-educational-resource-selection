@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q001_T__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:30:03.007180+00:00",
+ "response": {
+  "id": "chatcmpl-ea251b18-9684-4749-8827-78e423d0b69e",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R22\", \"R18\", \"R08\"], \"answer\": \"R22 is the foundational course that introduces programming in Python and computational problem solving for beginners with no prior experience. It explicitly targets students with little or no programming background and uses Python 3.5 to teach computational problem solving. R18 is a later, similar introductory course also using Python for students with little to no experience. R08 is the follow‑up course that builds on R22.\", \"cited_resource_ids\": [\"R22\"], \"evidence_quotes\": [{\"resource_id\": \"R22\", \"quote\": \"intended for students with little or no programming experience\"}, {\"resource_id\": \"R22\", \"quote\": \"The class uses the Python 3.5 programming language.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401803,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7973,
+   "completion_tokens": 187,
+   "total_tokens": 8160,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:30:10.525546+00:00",
+ "elapsed_seconds": 7.517679924145341
+}

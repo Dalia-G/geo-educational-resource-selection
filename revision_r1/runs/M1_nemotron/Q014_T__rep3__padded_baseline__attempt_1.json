@@ -1,0 +1,37 @@
+{
+ "request_id": "Q014_T__rep3__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:33:44.933005+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-aba56c14-3a0f-4317-8c81-ae2747b6198c",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R02\", \"R05\", \"R01\"], \"answer\": \"R02 is an undergraduate course titled 'Cellular Neurobiology' that explicitly introduces the structure and function of the nervous system with emphasis on cellular properties of neurons and other excitable cells, covering the structure and biophysical properties of excitable cells and synaptic transmission.\", \"cited_resource_ids\": [\"R02\"], \"evidence_quotes\": [{\"resource_id\": \"R02\", \"quote\": \\\"This course serves as an introduction to the structure and function of the nervous system. Emphasis is placed on the cellular properties of neurons and other excitable cells.\\\"}, {\"resource_id\": \"R02\", \"quote\\\": \\\"Topics covered include the structure and biophysical properties of excitable cells, synaptic transmission\\\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796222025,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4504,
+   "completion_tokens": 185,
+   "total_tokens": 4689,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:33:49.494689+00:00"
+}

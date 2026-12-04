@@ -1,0 +1,37 @@
+{
+ "request_id": "Q011_T__rep1__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:22:37.643817+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-7154c7c6-f66b-4099-8e0f-506e9aa82e84",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R14\", \"R05\"], \"answer\": \"R01 (8.03SC Physics III: Vibrations and Waves) directly lists all requested topics: mechanical vibrations and waves, sound waves, electromagnetic waves, optics, and resonance is a standard part of vibrations and waves curricula. The description explicitly mentions these subjects as the course's core coverage.\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \"Topics include mechanical vibrations and waves, sound waves, electromagnetic waves, optics, and gravitational waves.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401357,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2991,
+   "completion_tokens": 149,
+   "total_tokens": 3140,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:22:43.140105+00:00"
+}

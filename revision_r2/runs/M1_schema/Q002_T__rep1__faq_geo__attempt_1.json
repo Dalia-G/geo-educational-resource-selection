@@ -1,0 +1,37 @@
+{
+ "request_id": "Q002_T__rep1__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:17:12.202864+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-0bd96ab3-d4ed-4a80-b39f-9d56a2270665",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R16\", \"R01\", \"R02\"], \"answer\": \"The course 18.06 Linear Algebra directly addresses all requested topics: matrix theory, systems of equations, vector spaces, determinants, and eigenvalues, as stated in its description. The other listed resources do not mention these linear algebra topics.\", \"cited_resource_ids\": [\"R16\"], \"evidence_quotes\": [{\"resource_id\": \"R16\", \"quote\": \"This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401032,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3731,
+   "completion_tokens": 161,
+   "total_tokens": 3892,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:17:16.699984+00:00"
+}

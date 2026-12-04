@@ -1,0 +1,12 @@
+{
+ "schedule": {
+  "sequence": "33",
+  "request_id": "Q013_T__rep1__faq_geo",
+  "block_id": "Q013_T__rep1",
+  "query_id": "Q013_T",
+  "repetition": "1",
+  "condition": "faq_geo"
+ },
+ "status": "transport_exhausted",
+ "attempts": 4
+}

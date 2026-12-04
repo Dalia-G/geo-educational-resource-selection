@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q009_T__rep2__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:26:07.806984+00:00",
+ "response": {
+  "id": "chatcmpl-e6abdf70-9ec7-47dc-9474-4fdeaa1385b1",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R41\", \"R32\", \"R10\"], \"answer\": \"18.05 Introduction to Probability and Statistics directly covers all requested topics: combinatorics, random variables, probability distributions, Bayesian inference, hypothesis testing, and linear regression.\", \"cited_resource_ids\": [\"R41\"], \"evidence_quotes\": [{\"resource_id\": \"R41\", \"quote\": \"Topics include basic combinatorics, random variables, probability distributions, Bayesian inference, hypothesis testing, confidence intervals, and linear regression.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401568,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7947,
+   "completion_tokens": 130,
+   "total_tokens": 8077,
+   "prompt_tokens_details": {
+    "cached_tokens": 4384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:26:13.580676+00:00",
+ "elapsed_seconds": 5.773391752969474
+}

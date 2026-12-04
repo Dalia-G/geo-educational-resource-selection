@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_A__rep1__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:16:16.855299+00:00",
+ "response": {
+  "id": "chatcmpl-2cb06aa1-4aa0-4b4e-bba5-0b54a682260d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R42\", \"R26\", \"R43\"], \"answer\": \"The query asks for a course covering systems of linear equations, eigenvalues, and positive definite matrices. R42 (18.06 Linear Algebra) explicitly lists these exact topics in its description: systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices. R26 (18.700 Linear Algebra) also covers the same core material with a more theoretical emphasis, including systems of linear equations, eigenvalues, inner products, and quadratic forms. R43 (18.065) applies linear algebra to data science and machine learning, reviewing linear algebra concepts that include eigenvalues and positive definite matrices.\", \"cited_resource_ids\": [\"R42\"], \"evidence_quotes\": [{\"resource_id\": \"R42\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400977,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7834,
+   "completion_tokens": 231,
+   "total_tokens": 8065,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:16:22.778656+00:00",
+ "elapsed_seconds": 5.923280535731465
+}

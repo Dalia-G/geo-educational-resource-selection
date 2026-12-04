@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_A__rep3__competitor_full_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:32:48.874088+00:00",
+ "response": {
+  "id": "chatcmpl-91f727bb-8221-4f00-becf-314a65eb6e0d",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R28\", \"R21\", \"R31\"], \"answer\": \"The query asks for a course covering systems of linear equations, eigenvalues, and positive definite matrices. Resource R28 (18.06 Linear Algebra) explicitly lists these exact topics in its description: \\\"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\\\" This is a direct match to the user's needs. Resource R21 (18.700 Linear Algebra) also covers linear algebra rigorously including eigenvalues and systems of linear equations, but its description does not specifically mention positive definite matrices. Resource R31 (18.065) applies linear algebra to data science and machine learning, reviewing linear algebra concepts, but is more application-focused than foundational.\", \"cited_resource_ids\": [\"R28\"], \"evidence_quotes\": [{\"resource_id\": \"R28\", \"quote\": \"Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401969,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7834,
+   "completion_tokens": 263,
+   "total_tokens": 8097,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:32:57.266256+00:00",
+ "elapsed_seconds": 8.392036313191056
+}

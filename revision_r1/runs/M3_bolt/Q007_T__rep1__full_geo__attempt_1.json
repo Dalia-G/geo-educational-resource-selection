@@ -1,0 +1,37 @@
+{
+ "request_id": "Q007_T__rep1__full_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-02T15:39:10.988384+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-9890e3fe-1f29-45fe-982e-a37c6378f2c6",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R17\", \"R15\", \"R18\"], \"answer\": \"Course 6.006, Introduction to Algorithms, directly matches the query by teaching mathematical modeling of computational problems, common algorithms, and data structures, while also introducing basic performance analysis techniques. It is the most relevant match for the entire scope of the educational query. \\n\\n\\\"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\\\" \\n\\n\\\"It emphasizes the relationship between algorithms and programming and introduces basic performance measures and analysis techniques for these problems.\\\"\", \"cited_resource_ids\": [\"R17\"], \"evidence_quotes\": [{\"resource_id\": \"R17\", \"quote\": \"This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796225951,
+  "model": "nvidia/nemotron-3.5-bolt-e4b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4983,
+   "completion_tokens": 210,
+   "total_tokens": 5193,
+   "prompt_tokens_details": {
+    "cached_tokens": 384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T15:39:13.937233+00:00"
+}

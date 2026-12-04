@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q017_T__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:23:15.785931+00:00",
+ "response": {
+  "id": "chatcmpl-e022cc6c-b4bb-4f08-a039-dabf604909f5",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R37\", \"R21\", \"R35\"], \"answer\": \"Course 2.001 (R37) is explicitly described as an introduction to the mechanics of solids, covering geometry of deformation, internal forces, and material properties that relate forces to deformation. This directly matches the query's core topics.\", \"cited_resource_ids\": [\"R37\"], \"evidence_quotes\": [{\"resource_id\": \"R37\", \"quote\": \"This course provides an introduction to the mechanics of solids with applications to science and engineering. It emphasizes three essential features of mechanics analyses: the geometry of motion and/or deformation of structures and conditions of geometric fit; the forces on and within structures and assemblages; and physical aspects of structural systems, including material properties, that quantify relations between forces and motions or deformation.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401396,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 8045,
+   "completion_tokens": 188,
+   "total_tokens": 8233,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:23:41.050371+00:00",
+ "elapsed_seconds": 25.264363429043442
+}

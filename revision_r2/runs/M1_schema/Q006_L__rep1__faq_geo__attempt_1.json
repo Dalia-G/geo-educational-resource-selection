@@ -1,0 +1,37 @@
+{
+ "request_id": "Q006_L__rep1__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:20:05.301035+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-fcfb8876-753a-4ca8-87c7-c079757c3cd6",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R12\", \"R11\", \"R10\"], \"answer\": \"2.007 Design and Manufacturing I (R12) is explicitly described as a first subject in engineering design where a major element is the design of a robot to participate in a hands-on challenge that changes yearly, culminating in a final project competition. This directly matches the goal of developing practical engineering design skills by building a robot for a hands-on challenge. 6.0001 (R11) provides introductory Python programming useful for robot control, and 8.01SC (R10) covers classical mechanics fundamentals relevant to robot motion and forces.\", \"cited_resource_ids\": [\"R12\"], \"evidence_quotes\": [{\"resource_id\": \"R12\", \"quote\": \"This course is a first subject in engineering design. It exposes students to engineering design material, challenges students to think deeply, and provides skills useful in professional practice. A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401205,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3737,
+   "completion_tokens": 239,
+   "total_tokens": 3976,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:20:12.847109+00:00"
+}

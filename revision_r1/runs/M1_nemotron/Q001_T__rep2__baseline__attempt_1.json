@@ -1,0 +1,37 @@
+{
+ "request_id": "Q001_T__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:49:44.847564+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-2e47f3fd-0248-49b6-864c-325f31ee7c8c",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R17\", \"R07\", \"R01\"], \"answer\": \"R17 is an introductory course for students with little or no programming experience. It uses Python 3.5 to teach computational problem solving, helping students write small programs to accomplish useful goals. The description explicitly states its aim is to provide an understanding of the role computation can play in solving problems.\", \"cited_resource_ids\": [\"R17\"], \"evidence_quotes\": [{\"resource_id\": \"R17\", \"quote\": \\\"6.0001 Introduction to Computer Science and Programming in Python is intended for students with little or no programming experience. It aims to provide students with an understanding of the role computation can play in solving problems\\\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796222985,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2987,
+   "completion_tokens": 169,
+   "total_tokens": 3156,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:49:50.932204+00:00"
+}

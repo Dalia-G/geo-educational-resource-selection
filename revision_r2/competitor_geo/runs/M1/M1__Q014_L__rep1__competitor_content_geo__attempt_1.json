@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q014_L__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:22:26.255052+00:00",
+ "response": {
+  "id": "chatcmpl-8e9eed20-29b1-47a3-a589-04a3c8c2ed7e",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R12\", \"R08\", \"R10\"], \"answer\": \"9.01 Introduction to Neuroscience (R12) is the most direct match because it explicitly covers the mammalian nervous system with emphasis on nerve cell function, sensory systems, movement control, learning and memory — all core to neuronal communication, development, and information processing.\", \"cited_resource_ids\": [\"R12\"], \"evidence_quotes\": [{\"resource_id\": \"R12\", \"quote\": \"This course is an introduction to the mammalian nervous system, with emphasis on the structure and function of the human brain. Topics include the function of nerve cells, sensory systems, control of movement, learning and memory, and diseases of the brain.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401346,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7950,
+   "completion_tokens": 171,
+   "total_tokens": 8121,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:22:32.647305+00:00",
+ "elapsed_seconds": 6.392177322879434
+}

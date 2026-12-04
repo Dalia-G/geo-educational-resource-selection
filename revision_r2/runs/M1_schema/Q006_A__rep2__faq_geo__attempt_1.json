@@ -1,0 +1,37 @@
+{
+ "request_id": "Q006_A__rep2__faq_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T16:27:12.038248+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-d8370320-d43f-4e7b-8287-10e8370d522f",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R17\", \"R05\", \"R04\"], \"answer\": \"The resource R17 (2.007: Design and Manufacturing I) is the best match because it is explicitly described as a first engineering-design course that includes mechanical design and robotics, culminating in a final project competition where students build a robot to participate in a yearly challenge. The description notes the competition began in 1970 and has grown into an engineering design competition, directly addressing the user's central need.\", \"cited_resource_ids\": [\"R17\"], \"evidence_quotes\": [{\"resource_id\": \"R17\", \"quote\": \"This course is a first subject in engineering design. ... A major element of the course is design of a robot to participate in a challenge that changes from year to year.\"}, {\"resource_id\": \"R17\", \"quote\": \"The course's final project competition began in 1970 and has grown into an engineering design competition.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401632,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3739,
+   "completion_tokens": 223,
+   "total_tokens": 3962,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:27:17.194677+00:00"
+}

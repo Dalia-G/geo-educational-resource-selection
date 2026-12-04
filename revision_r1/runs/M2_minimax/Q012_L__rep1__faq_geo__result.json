@@ -1,0 +1,45 @@
+{
+ "schedule": {
+  "sequence": "126",
+  "request_id": "Q012_L__rep1__faq_geo",
+  "block_id": "Q012_L__rep1",
+  "query_id": "Q012_L",
+  "repetition": "1",
+  "condition": "faq_geo"
+ },
+ "status": "response",
+ "attempt": 1,
+ "metrics": {
+  "selection_usable": true,
+  "first_selection_success": 1,
+  "abstain": false,
+  "ranked_doc_ids": [
+   "DOC_012",
+   "DOC_003",
+   "DOC_011"
+  ],
+  "ranked_grades": [
+   3,
+   0,
+   1
+  ],
+  "rr_at_3": 1.0,
+  "recall_at_3": 1.0,
+  "target_hit_at_1": 1,
+  "target_hit_at_3": 1,
+  "target_rr_at_3": 1.0,
+  "target_rank_within_top3": 1,
+  "quote_fidelity": "pass",
+  "issues": [],
+  "finish_reason": "stop"
+ },
+ "usage": {
+  "prompt_tokens": 3655,
+  "completion_tokens": 245,
+  "total_tokens": 3900,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "returned_model": "minimaxai/minimax-m3.1-flash"
+}

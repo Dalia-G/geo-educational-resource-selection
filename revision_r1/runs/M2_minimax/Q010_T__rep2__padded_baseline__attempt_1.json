@@ -1,0 +1,34 @@
+{
+ "request_id": "Q010_T__rep2__padded_baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-04T11:58:03.927679+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-769c3a5e-f623-4600-9a24-01c379442ede",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R01\", \"R07\", \"R14\"], \"answer\": \"R01, 18.200: Principles of Discrete Applied Mathematics, is the course that covers all of the listed subjects: counting, generating functions, linear optimization, number theory, information theory, and coding theory. The course is an undergraduate mathematics offering in Spring 2024 and is communication intensive, with a writing component.\", \"cited_resource_ids\": [\"R01\"], \"evidence_quotes\": [{\"resource_id\": \"R01\", \"quote\": \"This course will teach illustrative topics in discrete applied mathematics, including counting, generating functions, probability, linear optimization, algebraic structures, basic number theory, information theory, and coding theory.\"}, {\"resource_id\": \"R01\", \"quote\": \"It is a CI-M, or Communication Intensive in the Major, course and includes a writing component.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796385514,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 4423,
+   "completion_tokens": 192,
+   "total_tokens": 4615,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T11:58:42.717762+00:00"
+}

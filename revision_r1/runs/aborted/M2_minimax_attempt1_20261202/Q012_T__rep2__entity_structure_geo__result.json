@@ -1,0 +1,12 @@
+{
+ "schedule": {
+  "sequence": "23",
+  "request_id": "Q012_T__rep2__entity_structure_geo",
+  "block_id": "Q012_T__rep2",
+  "query_id": "Q012_T",
+  "repetition": "2",
+  "condition": "entity_structure_geo"
+ },
+ "status": "transport_exhausted",
+ "attempts": 4
+}

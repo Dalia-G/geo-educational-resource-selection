@@ -1,0 +1,9 @@
+{
+ "request_id": "Q013_A__rep2__entity_structure_geo",
+ "attempt": 1,
+ "started_utc": "2026-12-04T12:02:18.115742+00:00",
+ "http_status": 429,
+ "status": "transient_error",
+ "body": "{\"status\":429,\"title\":\"Too Many Requests\"}",
+ "finished_utc": "2026-12-04T12:02:18.232658+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q002_L__rep3__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:15:12.308633+00:00",
+ "response": {
+  "id": "chatcmpl-1cb01ed2-d818-40b6-bc8f-b76d5b5dbb94",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R30\", \"R27\", \"R39\"], \"answer\": \"R30 (18.065) directly addresses matrix-based methods across disciplines, emphasizing linear algebra concepts key for machine learning, signal processing, data analysis, and deep learning with applications to probability, statistics, and optimization. R27 (18.06) is a foundational linear algebra course covering matrix theory topics useful in other disciplines. R39 (18.700) provides a rigorous, proof-oriented treatment of the same core matrix theory.\", \"cited_resource_ids\": [\"R30\"], \"evidence_quotes\": [{\"resource_id\": \"R30\", \"quote\": \"Linear algebra concepts are key for understanding and creating machine learning algorithms, especially as applied to deep learning and neural networks.\"}, {\"resource_id\": \"R30\", \"quote\": \"This course reviews linear algebra with applications to probability and statistics and optimization–and above all a full explanation of deep learning.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796400912,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7975,
+   "completion_tokens": 225,
+   "total_tokens": 8200,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:15:16.672423+00:00",
+ "elapsed_seconds": 4.363700716756284
+}

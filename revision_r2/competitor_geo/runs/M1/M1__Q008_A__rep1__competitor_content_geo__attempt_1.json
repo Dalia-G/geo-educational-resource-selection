@@ -1,0 +1,37 @@
+{
+ "request_id": "M1__Q008_A__rep1__competitor_content_geo",
+ "attempt": 1,
+ "status": "response",
+ "started_utc": "2026-12-04T16:17:44.969441+00:00",
+ "response": {
+  "id": "chatcmpl-137e31fd-f878-415c-8930-e00f9f19d474",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R34\", \"R12\", \"R28\"], \"answer\": \"6.830: Database Systems (R34) is the most direct match because its description explicitly lists relational algebra and data model, schema normalization, query optimization, and transactions — the exact topics the user needs for designing reliable database schemas and understanding query processing and optimization. The course is aimed at graduate and advanced undergraduate students and assumes familiarity with 6.033 or equivalent, making it appropriate for the stated task.\", \"cited_resource_ids\": [\"R34\"], \"evidence_quotes\": [{\"resource_id\": \"R34\", \"quote\": \"focusing on basics such as the relational algebra and data model, schema normalization, query optimization, and transactions\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796401065,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 7998,
+   "completion_tokens": 175,
+   "total_tokens": 8173,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-04T16:17:54.987178+00:00",
+ "elapsed_seconds": 10.017401881050318
+}

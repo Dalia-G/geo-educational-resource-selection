@@ -1,0 +1,9 @@
+{
+ "request_id": "Q011_T__rep1__full_geo",
+ "attempt": 2,
+ "started_utc": "2026-12-04T11:51:17.595801+00:00",
+ "http_status": 502,
+ "status": "transient_error",
+ "body": "",
+ "finished_utc": "2026-12-04T11:52:57.934798+00:00"
+}

@@ -1,0 +1,8 @@
+{
+ "request_id": "Q014_T__rep2__baseline",
+ "attempt": 3,
+ "started_utc": "2026-12-04T10:42:11.811065+00:00",
+ "status": "transient_error",
+ "error": "ProxyError: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by ProxyError('Unable to connect to proxy', ConnectionResetError(104, 'Connection reset by peer')))",
+ "finished_utc": "2026-12-04T10:42:11.918980+00:00"
+}

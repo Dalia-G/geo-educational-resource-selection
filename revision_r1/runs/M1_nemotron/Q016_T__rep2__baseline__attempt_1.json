@@ -1,0 +1,37 @@
+{
+ "request_id": "Q016_T__rep2__baseline",
+ "attempt": 1,
+ "started_utc": "2026-12-02T14:30:00.191167+00:00",
+ "http_status": 200,
+ "status": "response",
+ "response": {
+  "id": "chatcmpl-0213818c-7f11-47c4-8ca5-d454b4f4669f",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\n  \"abstain\": false,\n  \"ranked_resource_ids\": [\"R13\", \"R16\", \"R02\"],\n  \"answer\": \"Resource R13 (5.61: Physical Chemistry) explicitly lists quantum mechanics, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry as its topics, matching the query exactly.\",\n  \"cited_resource_ids\": [\"R13\"],\n  \"evidence_quotes\": [\n    {\n      \"resource_id\": \"R13\",\n      \"quote\": \"Topics include particles and waves, wave mechanics, semi-classical quantum mechanics, matrix mechanics, perturbation theory, molecular orbital theory, molecular structure, molecular spectroscopy, and photochemistry.\"\n    }\n  ]\n}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221800,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 2993,
+   "completion_tokens": 155,
+   "total_tokens": 3148,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  }
+ },
+ "finished_utc": "2026-12-02T14:30:07.579888+00:00"
+}

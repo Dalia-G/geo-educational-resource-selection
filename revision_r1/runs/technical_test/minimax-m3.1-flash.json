@@ -1,0 +1,30 @@
+{
+ "model": "minimaxai/minimax-m3.1-flash",
+ "http": 200,
+ "body": {
+  "id": "chatcmpl-06cd5a54-c210-4112-aa05-8c1cc4af6fde",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "content": "{\"abstain\": false, \"ranked_resource_ids\": [\"R05\", \"R13\", \"R08\"], \"answer\": \"Use R05, 8.03SC: Physics III: Vibrations and Waves. It directly addresses both parts of your question: disturbances of stable equilibria leading to oscillatory motion, and waves arising from coupled vibrating systems. The description specifically states that a disturbed system produces waves and vibrations and that waves arise from interconnected, coupled objects vibrating together. It also covers mechanical vibrations and waves, sound, and electromagnetic waves, making it the most direct match. R13, Classical Mechanics, is a useful supporting course for the underlying concepts of motion and forces, while R8, Mechanics & Materials I, offers related treatments of structural motion, deformation, and force-motion relationships.\", \"cited_resource_ids\": [\"R05\"], \"evidence_quotes\": [{\"resource_id\": \"R05\", \"quote\": \"If a system is disturbed from a stable equilibrium, the resultant motion will be waves and vibrations.\"}, {\"resource_id\": \"R05\", \"quote\": \"It explains that waves arise from many interconnected, coupled objects vibrating together.\"}]}",
+     "refusal": null,
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "logprobs": null
+   }
+  ],
+  "created": 1796221318,
+  "model": "minimaxai/minimax-m3.1-flash",
+  "object": "chat.completion",
+  "usage": {
+   "prompt_tokens": 3654,
+   "completion_tokens": 236,
+   "total_tokens": 3890,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  }
+ }
+}
