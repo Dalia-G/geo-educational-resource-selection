@@ -1,6 +1,6 @@
-# Revision R2: schema enforcement, lexical baselines, competitor-optimized GEO, and audit reliability
+# Revision materials (Reviewers 2 and 3): schema enforcement, lexical baselines, competitor-optimized GEO, and audit reliability
 
-Materials for the second revision of "Evaluating Generative Engine Optimization for Educational Resource Selection: Controlled Experiments with Large Language Models" (responses to Reviewers 2 and 3). The materials of the first revision are in `../revision_r1/`, and the Study 2 materials are in `../study-2/`. The Zenodo DOIs of the original release (v1) and of Study 2 (v2) are unchanged.
+Materials of the revision analyses performed in response to Reviewers 2 and 3 for "Evaluating Generative Engine Optimization for Educational Resource Selection: Controlled Experiments with Large Language Models". The analyses performed in response to Reviewer 1 are in `../revision_r1/`, and the Study 2 materials are in `../study-2/`. The Zenodo DOIs of the original release (v1) and of Study 2 (v2) are unchanged.
 
 ## Contents
 

@@ -1,6 +1,6 @@
-# Revision R1: additional models and length-matched control
+# Revision materials (Reviewer 1): additional models and length-matched control
 
-Materials for the revision of "Evaluating Generative Engine Optimization for Educational Resource Selection" (response to reviewer comments 1–3).
+Materials for the revision of "Evaluating Generative Engine Optimization for Educational Resource Selection" (analyses performed in response to Reviewer 1, comments 1–3). The analyses performed in response to Reviewers 2 and 3 are in `../revision_r2/`.
 
 - `protocol_revision_r1.md`: revision protocol (conditions, schedules, analyses, equivalence margin), fixed before the runs.
 - `freeze/frozen_manifest.json`: SHA-256 hashes of 105 input files recorded before the first request.
